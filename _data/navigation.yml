@@ -28,6 +28,9 @@
     - title: Performance Profile Guide (placeholder)
       url: /performance-profile.html
       key: performance-profile
+- title: Load Order
+  url: /load-order.html
+  key: load-order
 - title: Changelog
   url: /changelog.html
   key: changelog

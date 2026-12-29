@@ -873,7 +873,7 @@ These are mostly encounters and conversations rather than new provinces. Their p
 
 </details>
 
-For a broader inventory, visit the [Authoria Modlist Grimoire](https://modlistgrimoire.com/modlists/authoria-requiem-reforged) or browse the **Quests and Newlands** category in MO2.
+For a broader inventory, visit the [Authoria load order](https://authoria-modding.github.io/Authoria-Requiem-Reforged/load-order.html) or browse the **Quests and Newlands** category in MO2.
 
 #### The VICN sequence
 

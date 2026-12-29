@@ -1,0 +1,33 @@
+---
+title: Load order
+description: Every mod and plugin in Authoria, in install order. Search by name, browse by category, and follow each mod to its page.
+key: load-order
+---
+<script src="{{ '/assets/load-order.js' | relative_url }}" defer></script>
+<main id="main" class="container guide-main">
+  <header class="page-heading">
+    <a class="eyebrow breadcrumb" href="{{ '/' | relative_url }}">Authoria <span aria-hidden="true">/</span> The list</a>
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.description }}</p>
+  </header>
+  <div class="lo" data-source="{{ '/assets/load-order.json' | relative_url }}">
+    <dl class="lo-stats"></dl>
+    <div class="lo-bar">
+      <div class="lo-tabs" role="tablist" aria-label="Load order view">
+        <button type="button" role="tab" id="lo-tab-mods" aria-controls="lo-mods" aria-selected="true">Mods</button>
+        <button type="button" role="tab" id="lo-tab-plugins" aria-controls="lo-plugins" aria-selected="false" tabindex="-1">Plugins</button>
+      </div>
+      <input class="lo-search" type="search" placeholder="Search mods and plugins" aria-label="Search mods and plugins" autocomplete="off" spellcheck="false">
+      <div class="lo-tools">
+        <label><input class="lo-off" type="checkbox" checked> Show mods that are off by default</label>
+        <button class="lo-expand" type="button">Expand all</button>
+        <button class="lo-collapse" type="button">Collapse all</button>
+      </div>
+    </div>
+    <p class="lo-status" role="status">Loading the load order…</p>
+    <div id="lo-mods" role="tabpanel" aria-labelledby="lo-tab-mods"></div>
+    <div id="lo-plugins" role="tabpanel" aria-labelledby="lo-tab-plugins" hidden></div>
+    <noscript><p>This page needs JavaScript to show the load order.</p></noscript>
+    <div class="guide-bottom"><a href="{{ '/' | relative_url }}">← All guides</a><a href="#main">Back to top ↑</a></div>
+  </div>
+</main>
