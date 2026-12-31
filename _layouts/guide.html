@@ -1,25 +1,19 @@
 ---
 layout: default
 ---
-<main id="main" class="container guide-main">
-  <header class="page-heading">
-    <a class="eyebrow breadcrumb" href="{{ '/' | relative_url }}">Authoria <span aria-hidden="true">/</span> The guidebook</a>
-    <h1>{{ page.title }}</h1>
-    <p>{{ page.description }}</p>
-  </header>
-  <div class="guide-layout">
-    <aside class="guide-sidebar" aria-label="Guide sections">
-      <details class="toc-disclosure" open>
-        <summary>On this page <span aria-hidden="true">⌄</span></summary>
-        <nav class="toc" aria-label="On this page">
-          {% for item in page.toc %}<a class="toc-level-{{ item.level }}" href="#{{ item.id }}">{{ item.label }}</a>{% endfor %}
-        </nav>
-      </details>
-      <a class="source-link" href="https://github.com/Authoria-Modding/Authoria-Requiem-Reforged/blob/main/{{ page.source_file }}">View source on GitHub ↗</a>
-    </aside>
-    <div class="guide-body">
+<main id="main">
+  <div class="wrap guide">
+    {% assign header = site.data.headers[page.key] %}{% if header %}<h1 class="heading-img"><img src="{{ '/assets/images/headers/' | append: header.file | append: '.webp' | relative_url }}" alt="{{ page.title | escape }}" width="{{ header.width }}" height="271"></h1>{% else %}<h1 class="page-title">{{ page.title }}</h1>{% endif %}
+    {% if page.lead and page.lead != "" %}<div class="lead">
+{{ page.lead }}
+    </div>{% endif %}
+    {% if page.key == 'installation' %}<div class="guide-plain">{% else %}<div class="guide-layout">
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        {% for item in page.toc %}<a class="toc-level-{{ item.level }}" href="#{{ item.id }}">{{ item.label }}</a>{% endfor %}
+      </nav>{% endif %}
       <article class="prose">{{ content }}</article>
-      <div class="guide-bottom"><a href="{{ '/' | relative_url }}">← All guides</a><a href="#main">Back to top ↑</a></div>
     </div>
+    <div class="guide-bottom"><a href="{{ '/' | relative_url }}">All guides</a><a href="#top">Back to top</a></div>
   </div>
 </main>

@@ -10,7 +10,6 @@ module Authoria
     "GameplayGuide.md" => ["gameplay", "Gameplay guide", "Find your footing in Requiem. Character setup, progression, survival, combat, and exploration."],
     "SafeCustomizationGuide.md" => ["safe-customization", "Safe Customization Practices", "Rule 11 preparation: profiles, isolated changes, compatibility checks, and rollback habits."],
     "Authoria_Tool_Running_Guide.md" => ["tools", "Tool running guide", "Regenerate outputs after modifying the list. Step-by-step instructions for BodySlide, Pandora, Reqtificator, and LOD tools."],
-    "PerformanceProfileGuide.md" => ["performance-profile", "Performance Profile Guide", "Placeholder for Authoria 2.9.10. Configuration details and instructions will be added later."],
     "Changelog.md" => ["changelog", "Changelog", "Release notes, additions, and fixes. Check each version’s save compatibility before updating."]
   }.freeze
 
@@ -93,10 +92,16 @@ module Authoria
           "<a class=\"image-zoom\" href=\"#{src}\" aria-label=\"Enlarge screenshot\"><img#{attrs} loading=\"lazy\" decoding=\"async\"></a>"
         end
         html.gsub!(/<table(.*?)>(.*?)<\/table>/m, '<div class="table-scroll" tabindex="0" role="region" aria-label="Scrollable reference table"><table\1>\2</table></div>')
+        lead = ""
+        cut = key == "changelog" ? nil : html.index("<h2")
+        if cut && cut > 0
+          lead = html[0, cut].sub("<ul>", '<ul class="stars">')
+          html = html[cut, html.length - cut]
+        end
         page = Jekyll::PageWithoutAFile.new(site, site.source, "", "#{key}.html")
         page.content = html
         page.data.merge!("layout" => "guide", "title" => title, "description" => description,
-                         "key" => key, "source_file" => file, "toc" => toc)
+                         "key" => key, "source_file" => file, "toc" => toc, "lead" => lead)
         site.pages << page
       end
     end

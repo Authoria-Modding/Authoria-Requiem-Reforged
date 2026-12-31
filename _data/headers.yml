@@ -1,0 +1,21 @@
+installation:
+  file: installation-guide
+  width: 2767
+post-installation:
+  file: post-installation-guide
+  width: 3503
+gameplay:
+  file: gameplay-guide
+  width: 2342
+safe-customization:
+  file: safe-customization-practices
+  width: 4316
+tools:
+  file: tool-running-guide
+  width: 2923
+changelog:
+  file: changelog
+  width: 1634
+load-order:
+  file: load-order
+  width: 1738
