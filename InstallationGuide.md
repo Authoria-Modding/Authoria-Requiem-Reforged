@@ -1,111 +1,107 @@
-# Authoria — Requiem Reforged — Installation Guide
+# Authoria - Requiem Reforged: Installation Guide
 
-This guide covers requirements, prerequisites, preparation, downloading, and installation. After Wabbajack finishes, continue with [Post-installation & Official Options](PostInstallationGuide.md).
+This is the definitive guide to getting this list on your PC, covering:
 
-Authoria includes nudity and optional adult scenes. Read [Presentation and adult content](GameplayGuide.md#presentation-and-adult-content) before installing.
+- [System Requirements](#system-requirements)
+- [Prerequisites](#prerequisites)
+- [Preparation](#preparation)
+- [Downloading](#downloading)
+- [Installation](#installation)
 
-## Contents
+Once Wabbajack is done and the list is installed, you will need to continue to the [Post Installation](PostInstallationGuide.md) section.
 
-- [Requirements](#requirements)
-- [Installation steps](#installation-steps)
-- [After installation](#after-installation)
+Disclaimer: this list is NSFW. It is not invasive, but nudity exists and adult content can be found when you go looking for it. [Presentation and adult content](GameplayGuide.md#presentation-and-adult-content) says what is in there.
 
-## Requirements
+## System Requirements
 
-### My System Specs (Reference Build)
+### My system specs
 
-| Component  | Specs                       |
-|------------|-----------------------------|
-| CPU        | AMD Ryzen 7 9800X3D         |
-| GPU        | ASUS ROG ASTRAL 5070ti      |
-| RAM        | 32GB DDR5-4800              |
-| Storage    | M.2 2TB SSD (PCIe Gen 4x4)  |
+This is the PC the list is built and tested on.
 
-###  Recommended System Specs
+| Component | Specs |
+|-----------|-------|
+| CPU | Intel Core i9-14900K |
+| GPU | NVIDIA GeForce RTX 5090 (32GB) |
+| RAM | 64GB DDR5-6400 |
+| Storage | 2TB NVMe M.2 SSD (PCIe Gen 5) |
 
- **System Requirements for Authoria - Requiem Reforged**
+### What your PC needs
 
-| Component     | 🟡 Minimum (Playable; see Texture Downscaler guidance)                 | 🟢 Recommended (Ideal)                               |
-|---------------|---------------------------------------------------------|------------------------------------------------------|
-| **CPU**       | Intel Core i5 (11th Gen) / AMD Ryzen 5 (5000 series)    | Intel Core i7 (13th Gen) / AMD Ryzen 7 (7000 series) |
-| **RAM**       | 32GB DDR4                                               | 32GB DDR5                                            |
-| **Pagefile**  | 40GB                                                    | 40GB                                                 |
-| **Storage**   | Internal SATA SSD                                       | NVMe M.2 SSD                                         |
-| **GPU**       | NVIDIA RTX 3000 series / AMD RX 6000 series             | NVIDIA RTX 4000 series / AMD RX 7000 XT              |
-| **VRAM**      | <16GB                                                   | 16GB                                                 |
-| **Disk Space**| ~273GB Download / ~551GB Installed / ~824GB Total       | ~273GB Download / ~551GB Installed / ~824GB Total    |
+| Component | 🟡 Minimum (playable; see the Texture Downscaler guidance) | 🟢 Recommended |
+|-----------|-------------------------------------------------------------|----------------|
+| CPU | Intel Core i5 (11th Gen) / AMD Ryzen 5 (5000 series) | Intel Core i7 (13th Gen) / AMD Ryzen 7 (7000 series) |
+| RAM | 32GB DDR4 | 32GB DDR5 |
+| Pagefile | 40GB | 40GB |
+| Storage | Internal SATA SSD | NVMe M.2 SSD |
+| GPU | NVIDIA RTX 3000 series / AMD RX 6000 series | NVIDIA RTX 4000 series / AMD RX 7000 XT |
+| VRAM | <16GB | 16GB |
+| Disk space | ~256GB download / ~525GB installed / ~780GB total | ~256GB download / ~525GB installed / ~780GB total |
 
-Before continuing, make sure these system components are installed — they are required for Wabbajack and Skyrim to function correctly:
+## Prerequisites
+
+Wabbajack and Skyrim both need these installed:
 
 - [Microsoft Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
-- [.NET SDK](https://dotnet.microsoft.com/download) - both .NET 8 and .NET 9 are required
+- [.NET SDK](https://dotnet.microsoft.com/download). You need both .NET 8 and .NET 9.
 - [.NET Framework](https://dotnet.microsoft.com/download/dotnet-framework)
 
-> If you're unsure whether these are already installed, it's safe to install them again — they will update or repair as needed.
+Not sure if you already have them? Install them again. They will update or repair themselves.
 
-Before you begin, make sure you meet the following **hard requirements**:
+Three things are hard requirements:
 
-- **You must own and install Skyrim Anniversary Edition (AE).**  
-  The Standard Special Edition (SSE) will not work — this modlist requires the full AE version with all Creation Club content. You must launch the game and download the CC content prior to Wabbajack install
+- **You must own Skyrim Anniversary Edition (AE).** Standard Special Edition will not work. The list needs the full AE with all Creation Club content.
+- **Install on an internal SSD.** An HDD or any external drive gives you long load times, freezing, and crashes.
+- **Skyrim must be set to English.** [How to change Skyrim's language](https://help.bethesda.net/app/answers/detail/a_id/651/~/how-do-i-change-the-language-in-skyrim%3F)
 
-- **Installation must be on an Internal SSD.**  
-  Installing to an HDD or any external storage device will result in long load times, freezing, and crashes.
+## Preparation
 
-- Your Skyrim installation **must be set to English**  
- [How to change Skyrim’s language](https://help.bethesda.net/app/answers/detail/a_id/651/~/how-do-i-change-the-language-in-skyrim%3F)
+1. **Make a clean Skyrim AE install.**
+   This video shows every step below: [GamerPoets: Clean Skyrim Setup Guide](https://www.youtube.com/watch?v=B1QyAj4c564&ab_channel=GamerPoets)
 
----
+    - Uninstall Skyrim in Steam if you have it installed.
+    - Go to `Documents\My Games\Skyrim Special Edition` and delete everything in it. Back it up first if you want to keep it.
+    - Install Skyrim Anniversary Edition in Steam.
+    - Launch Skyrim once through Steam. Go to the main menu, download the Creation Club content from the popup, then close the game. Do not change any settings or start a game.
 
-### Installation Steps
+2. **Make two folders.**
+   You need one for the list and one for the downloaded mods. This guide calls them `\modlists` and `\downloaded mods`, but you can name them anything. They can be on different drives, as long as each drive has enough free space.
 
-1. **Download Wabbajack**  
-   Get the latest version of Wabbajack from [https://www.wabbajack.org/](https://www.wabbajack.org/)
+3. **Add antivirus exclusions for both folders.**
 
-2. **Prepare a Clean Skyrim AE Installation**  
-   *All of the steps below are shown in this video:*  
-   [GamerPoets – Clean Skyrim Setup Guide](https://www.youtube.com/watch?v=B1QyAj4c564&ab_channel=GamerPoets)
+    - In Windows Defender, open `Windows Security` -> `Virus and Threat Detection` -> `Manage settings`.
+    - Scroll all the way down to Exclusions and click `Add or remove exclusions`.
+    - Add the two folders you just made.
+    - Turn off Smart App Control if your Windows has it.
+    - If you use a different antivirus, add the exclusions however it wants them.
 
-   - Uninstall any existing Skyrim installation via Steam.
-   - Navigate to `Documents\My Games\Skyrim Special Edition` and delete all contents (back up if desired).
-   - Reinstall **Skyrim Anniversary Edition** via Steam.
-   - **Launch Skyrim AE once through Steam** to allow all Creation Club content to download.  
-     Do **not** change any settings or start a game — just reach the main menu, download the Creation Club content via the popup, then close it.
+## Downloading
 
-3. **Create folders and Defender exceptions**
-   - In Windows, create a `\modlists` directory and a `\downloaded mods` directory if you do not already have them. They do not need to be on the same drive, but each needs to be on a drive with adequate available storage capacity. You do not have to use those exact names.
-   - Assuming you are using Windows Defender as your antivirus, open `Windows Security` -> `Virus and Threat Detection` -> `Manage settings`.
-   - Scroll all the way down to the Exclusions section. Click `Add or remove exclusions`.
-   - Select and add the two directories mentioned above.
-   - Turn off Smart App Control if you have that in your windows.
-   - (If you're using an antivirus other than Defender, add exclusions in whatever manner your AV requires.)
+1. **Get Wabbajack.**
+   Download the latest version from [wabbajack.org](https://www.wabbajack.org/).
 
-4. **Launch Wabbajack**
-   - Open Wabbajack.
-   - Click the **Modlists Browser** tab.
-   - In the **upper-left corner**, enable:
-     - **Show Unofficial Lists**
-   - Use the search bar to find **Authoria - Requiem Reforged**.
+2. **Find the list.**
 
-5. **Select the Modlist**
-   - Click on **Authoria - Requiem Reforged**.
-   - Choose:
-     - A **Download Location** – where Wabbajack will store mod archives.  
-       Select the `\downloaded mods` directory from Step 3.  
-     - An **Installation Location** – where the modlist will be fully installed and run from.  
-       Create a `\Authoria` directory in the `\modlists` folder from Step 3.  
-        **This must be on an SSD** for performance and stability.  
+    - Open Wabbajack and click the **Modlists Browser** tab.
+    - In the upper-left corner, turn on **Show Unofficial Lists**.
+    - Search for **Authoria - Requiem Reforged** and click it.
 
-6. **Start Installation**
-   - Click **Start** to begin the automated installation.
-   - Wabbajack will handle the process automatically.
-   - If any files fail to download, Wabbajack will **clearly identify the missing file**.
+3. **Pick your two locations.**
 
-   >  *Optional:* [Watch Biggie’s Wabbajack Install Guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss)
+    - **Download Location** is where Wabbajack keeps the mod archives. Pick your `\downloaded mods` folder.
+    - **Installation Location** is where the list is installed and run from. Make an `\Authoria` folder inside your `\modlists` folder and pick that. It has to be on an SSD.
 
-7. **While Wabbajack is running:**
-   - Join the [Discord server](https://discord.gg/J6VkyeXDUv) and ask any questions you might have.
-   - Review the [Gameplay Guide](https://github.com/Authoria-Modding/Authoria-Requiem-Reforged/blob/main/GameplayGuide.md)
+## Installation
+
+1. **Click Start.**
+   Wabbajack does the rest. If a file fails to download, it tells you which one.
+
+    Optional: [watch Biggie's Wabbajack install guide](https://www.youtube.com/watch?v=nApuOZWp12c&ab_channel=biggie_boss).
+
+2. **While Wabbajack is running:**
+
+    - Join the [Discord server](https://discord.gg/J6VkyeXDUv) and ask us anything.
+    - Read the [Gameplay Guide](GameplayGuide.md).
 
 ## After installation
 
-Continue with [Post-installation & Official Options](PostInstallationGuide.md) before starting your character. The [Gameplay Guide](GameplayGuide.md) covers character initialization, saving, controls, and player reference material.
+Do [Post-installation & Official Options](PostInstallationGuide.md) before you start a character. The [Gameplay Guide](GameplayGuide.md) covers character initialization, saving, controls, and player reference material.

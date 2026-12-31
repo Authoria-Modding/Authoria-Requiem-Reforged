@@ -1,6 +1,7 @@
-# Authoria - Requiem Reforged — Gameplay Guide
+# Authoria - Requiem Reforged: Gameplay Guide
 
-Welcome to **Authoria - Requiem Reforged**, built on **Requiem 6.0.2**. Complete [Post-installation & Official Options](PostInstallationGuide.md) first, then use this guide for character setup and player reference.
+Welcome to Authoria - Requiem Reforged. The list is built on Requiem 6.0.2. Do [Post-installation & Official Options](PostInstallationGuide.md) first. Then use this guide to set up your character, and come back to it whenever you need to look something up.
+
 ## Contents
 
 - [1. Set up and start your game](#1-set-up-and-start-your-game)
@@ -31,115 +32,210 @@ Welcome to **Authoria - Requiem Reforged**, built on **Requiem 6.0.2**. Complete
 
 ## 1. Set up and start your game
 
-Follow this route for a new character:
+For a new character, go in this order:
 
-1. Read [Understanding Requiem](#understanding-requiem), then choose a general build.
-2. Complete [Post-installation & Official Options](PostInstallationGuide.md), choose your options and difficulty, then launch.
-3. Finish [character initialization](#creating-your-character), spend your three starting perks, and choose a start.
-4. Review [first-session settings and controls](#first-session-settings-and-controls); settings changes are optional.
-5. Choose your [saving routine](#saving-and-loading), including profile setup if using SSSO3.
-6. Prepare [food](#food-in-authoria), water, rest, warm gear, and a route to shelter before travelling farther. Look for [early jobs](#early-game-jobs-and-bounties) and check each destination before accepting.
+1. Read [Understanding Requiem](#understanding-requiem) and pick a rough build.
+2. Do [Post-installation & Official Options](PostInstallationGuide.md). Pick your options and your difficulty there, then launch the game.
+3. Make your character and go through the [starting setup](#creating-your-character). Spend your three starting perks and choose a start.
+4. Look over [first-session settings and controls](#first-session-settings-and-controls). You do not have to change any settings.
+5. Decide [how you will save](#saving-and-loading). If you want SSSO3, set up its profile now.
+6. Before you travel far, sort out [food](#food-in-authoria), water, rest, warm gear, and a route to shelter. Look for [early jobs](#early-game-jobs-and-bounties), and check where each one sends you before you accept it.
 
 ### Creating your character
 
 #### Plan your build
 
-Choose a main way to fight and the skills you want to support it. Read [Character foundations](#character-foundations) for race, birthsign, and religion choices before committing.
+Pick one main way to fight and the skills that support it. Before you commit, read [Character foundations](#character-foundations) for race, birthsign, and religion.
+
+Give your character a name in the character menu. **Do not leave it as Prisoner.** The automatic [SSSO3 profile setup](#automatic-profile-setup) skips any character with that name.
 
 #### Complete the starting-room setup
 
-After you select your race, a series of messages guides you through initialization.
+The setup starts when you finish your character and close the character menu. A series of prompts then walks you through it.
 
-> **You cannot move during initialization.** Follow the prompts and wait for the final message; repeatedly pressing keys will not speed up setup.
+> **You cannot move during initialization.** Answer each prompt and wait for the final message. Pressing keys over and over does not make it go faster.
 
-The sequence is:
+It runs in this order:
 
-1. The first welcome message appears.
-2. **[Starting Choices](https://www.nexusmods.com/skyrimspecialedition/mods/62901)** runs.
-3. **[SkySigns](https://www.nexusmods.com/skyrimspecialedition/mods/147884)** runs; choose your birthsign.
-4. **[Devotion](https://www.nexusmods.com/skyrimspecialedition/mods/185531)** runs; each race has custom settings, so consult the mod's articles for guidance.
-5. Choose your difficulty.
-6. The final message appears and movement becomes available.
+1. The welcome message appears. Click **Proceed**.
+2. **[Starting Choices](https://www.nexusmods.com/skyrimspecialedition/mods/62901)** runs. You get **40 tokens** to trade for starting gear. If you accept, everything you are carrying is removed first, so this gear is your real start. You can buy single items, or a **Starter Kit** that bundles a weapon, armor, potions and a meal. The Warrior, Two-Handed Warrior, Mage and Thief kits cost 25 tokens. The Barbarian, Spell Sword, Merc and Paladin kits cost 35. The Wizard kit costs 40. Spend all of your tokens. Any you have left are taken away when you finish.
+3. **[SkySigns](https://www.nexusmods.com/skyrimspecialedition/mods/147884)** runs. Choose your birthsign.
+4. **[Devotion](https://www.nexusmods.com/skyrimspecialedition/mods/185531)** runs. What you see depends on your race. Some races get a choice to make and confirm, and the rest get a single info box. Each race is set up differently, so read the mod's articles if you want guidance.
+5. Choose your difficulty: **Easy** or **Normal**. If you want Easy, you should already have enabled the Easy Mode mods in MO2. Picking Easy here without those mods only softens survival, injuries, and two boss mods. It does not change Requiem's combat. [Choose your difficulty](PostInstallationGuide.md#choose-your-difficulty) has those steps, and one more to do in the MCM afterwards.
+6. The list applies its settings to the mod menus. This takes a while, and you still cannot move. Leave it alone.
+7. The final message appears. Click **Let's Go**, and you can move.
 
-**Spend your starting perks before heading out.** Requiem gives you **three free perk points** at the start of a new game. Use them on the skills your character will rely on instead of saving them for later. Early perks can make a major difference to your ability to fight and use those skills.
+**Spend your starting perks before you head out.** Requiem gives you **three free perk points** at the start of a new game. Put them into the skills your character will rely on. Do not save them for later. Early perks make a big difference to how well you fight and use those skills.
 
 #### Choosing a start with Alternate Perspective
 
-Authoria uses **Alternate Perspective** as its alternate-start mod. You can begin exploring Skyrim without starting the main quest.
+Authoria uses **Alternate Perspective** as its alternate-start mod. You can start exploring Skyrim without starting the main quest.
 
-In the starting room, interact with the **golden dragon statue** to choose where your adventure begins. **If you are new to Authoria, choose the start at the end of Helgen.** It gives you a familiar place to learn the new mechanics before heading farther into the world.
+In the starting room, interact with the **golden dragon statue** to choose where your adventure begins. **If you are new to Authoria, choose the start at the end of Helgen.** In the menu it is under **Dragonborn**, and it is called **Helgen Keep (End)**. It puts you at the end of the Helgen cave, and *Unbound* is marked complete when you walk out. It gives you a familiar place to learn the new mechanics before you head farther into the world.
 
-If you leave the starting room and want to begin the main quest later, return to **Helgen** and find the golden dragon **behind the inn**. You can reach it by climbing in from outside or by using the locked door in the inn's basement. Interact with the dragon to start the main quest.
+The statue also has extra starts from Adventurer's Start and Through the Woods, including one in Bruma.
 
-You can also speak to the innkeeper and rent the best room, but that route can be bugged. Use the golden dragon if the innkeeper option does not work.
+The **Book of Origins** lets you pick a background story for your character, or roll a random one. It starts a short personal quest. In Authoria it carries no penalty if you ignore it.
+
+If you leave without choosing, you get the default start, which is Helgen's inn, the Resting Pilgrim.
+
+If you leave the starting room and want to begin the main quest later, go back to **Helgen** and find the golden dragon **behind the inn**. You can reach it by climbing in from outside, or through the locked door in the inn's basement. Interact with the dragon to start the main quest.
+
+You can also talk to the innkeeper and pick **"Give me your best room. (Start Intro)"**. The intro then starts the next time you sleep in the inn. That route can be bugged. Use the golden dragon if the innkeeper option does not work.
 
 ### First-session settings and controls
 
-Press **F11** at any time to view keybinds.
+Press **F11** at any time to see the keybinds. If you play on a controller, it shows the full controller map.
 
-**Authoria's MCM and SKSE Menu Framework settings are already configured.** Adjusting them is completely optional; use the options below only if you want to personalize your experience.
+**Authoria's MCM and SKSE Menu Framework settings are already set up.** You do not have to change anything. Use the options below only if you want to adjust the game to your taste.
+
+Two things to know before you start playing:
+
+- **Some menus do not pause the game.** Outside combat, the world keeps running while you are in your inventory, the magic menu, favorites, a container, or a lock. In combat, these menus pause the game as usual.
+- **If your HUD disappears** (crosshair, compass, TrueHUD), cast the **Reset HUD** power. You will find it under Magic, then Powers. Try it before you restart the game.
+
+#### Keys to know first
+
+F11 shows the whole list. These are the ones you will want early:
+
+| Key | What it does |
+| --- | --- |
+| **F11** | Shows the keybinds. |
+| **G** | Opens the Wheeler item and spell wheel. |
+| **Left Alt** | Dodge, once you have the perk for it. See [Unlocking dodge](#unlocking-dodge). |
+| **Middle mouse button** | Locks on to a target. |
+| **0** / **-** / **=** | Drinks a health, stamina, or magicka potion. |
+| **Semicolon (`;`)** | Fills your water bottles. |
+| **H** | Whistles for your horse. |
+| **B** | Opens Quick Follower Commands. |
+| **F3** | Opens SKSE Menu Framework. |
+| **O** | Opens the OBody preset list. |
+
+Power attack and parry are on the two side buttons of your mouse. The front one is power attack and the back one is parry. If your mouse has no side buttons, rebind both in the **F3** menu before your first fight. [Combat controls at a glance](#combat-controls-at-a-glance) has the fighting keys, with the controller buttons.
+
+<details>
+<summary><strong>Every key the list sets up</strong></summary>
+
+These come from the settings we ship. You can rebind any of them in the mod's own menu.
+
+| Key | What it does | Mod |
+| --- | --- | --- |
+| **G** | Open the item and spell wheel | Wheeler |
+| **E** / **Q** (wheel open) | Next wheel / previous wheel | Wheeler |
+| **Mouse wheel** (wheel open) | Move between the items in a slot | Wheeler |
+| **E** (loot window) | Take the highlighted item | QuickLoot IE |
+| **R** (loot window) | Take everything | QuickLoot IE |
+| **Q** (loot window) | Open the full container screen | QuickLoot IE |
+| **T** (in a container) | Quick item transfer | Quick Item Transfer |
+| **Left Alt** | Dodge | TK Dodge |
+| **Front side mouse button** | Power attack | Simple Power Attack |
+| **Back side mouse button** | Parry | Dual Wield Parrying SKSE |
+| **Middle mouse button** | Lock on to a target | True Directional Movement |
+| **X** | Cycle stance | Stances NG |
+| **0** / **-** / **=** | Health, stamina, or magicka potion | Smart Optimal Salves |
+| **Semicolon (`;`)** | Fill your water bottles | SunHelm |
+| **Backslash (`\`)** | Build a campfire | Campfire |
+| **Backslash (`\`)** | Save, once SSSO3 is enabled | SSSO3 |
+| **Right Bracket (`]`)** | Pitch a tent | Campfire - Tent Pitcher |
+| **N** | Bathe | Dirt and Blood |
+| **Apostrophe (`'`)** | Bathe your followers | Dirt and Blood |
+| **H** | Whistle for your horse | Horse Whistle Key |
+| **B** | Quick Follower Commands | Swiftly Order Squad |
+| **L** | Lantern on or off | Lights On |
+| **Right Ctrl** | Auto walk to your map marker | Auto Move |
+| **Space** (at a ledge) | Climb or vault | SkyParkour |
+| **K** | Open the Bestiary | The Dragonborn's Bestiary |
+| **U** | Open the character sheet | Character Menu SE |
+| **Comma (`,`)** | Devotion's Book of Days | Devotion |
+| **Right Alt** | Store quest items | YEET - Store Quest Items |
+| **O** | Body preset list, for you or the NPC you are looking at | OBody NG |
+| **Middle mouse button** (inventory) | Turn your character in the preview | Show Player In Inventory |
+| **Ctrl+Backspace** | Open the Immersive Equipment Displays menu | Immersive Equipment Displays |
+| **C** (in menus) | Zoom the item preview in and out | Menu Zoom |
+| **Caps Lock** | Switch between always running and always walking | Skyrim |
+| **Numpad \*** | Show or hide the FPS counter | ENB |
+| **F1** to **F4** | SkyUI favorite groups 1 to 4 | SkyUI |
+| **F3** | Open SKSE Menu Framework | SKSE Menu Framework |
+| **F11** | Show the keybinds | Hotkey Reminder |
+
+</details>
+
+#### Looting, the wheel, and the Shift key
+
+- **The loot window.** Look at a container or a body and a small loot list appears. **E** takes the highlighted item, **R** takes everything, and **Q** opens the full container screen. The list does not show while you are mounted, or for an empty container.
+- **The wheel.** Press **G** to open Wheeler. It is the quick way to swap weapons, spells, potions, and shouts without opening your inventory. **E** and **Q** flip between wheels, and the mouse wheel moves between the items in one slot.
+- **Left Shift is the modifier key.** Several mods use it for a second action. **Shift+Q** on a body feeds if you are a vampire, or picks up an animal carcass. Hold Shift while you press **E** on an item lying in the world to use it instead of taking it. Armor and weapons are equipped, potions are drunk, food is eaten, and poison goes on your weapon. An unread book normally opens and a read book is normally taken, and Shift swaps that. **Shift+E** on a follower opens their inventory, on a trainer opens training, and on a merchant opens their shop.
+- **Stuck with a quest item?** Open your inventory, point at it, and press **Right Alt**. Confirm, and it moves to a hidden store. To get it back, open the MCM, pick the mod's **Stored Quest Items** page, and choose **Access**. Do not store an item a running quest still needs.
+- **Photo Mode** is in the pause menu. It freezes time and lets you move the camera, pose, and change the weather for a screenshot. Set a hotkey in its MCM if you want one.
 
 #### Useful MCM settings
 
-The **Mod Configuration Menu (MCM)** contains settings for individual mods.
+The **Mod Configuration Menu (MCM)** holds the settings for individual mods.
 
 | Mod | Settings you can adjust |
 | --- | --- |
-| [Select Your Season](https://www.nexusmods.com/skyrimspecialedition/mods/64278) | Choose the season you start in. |
-| [SunHelm](https://www.nexusmods.com/skyrimspecialedition/mods/39414) | Adjust hunger, thirst, and fatigue rates. |
-| [Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671) | Adjust the cold rate. |
-| [SmoothCam](https://www.nexusmods.com/skyrimspecialedition/mods/41252) | Choose a camera preset in the Presets tab. |
-| [TK Dodge](https://www.nexusmods.com/skyrimspecialedition/mods/56956) | Assign your dodge key or disable the perk requirement. |
-| [Fast Travel Cost](https://www.nexusmods.com/skyrimspecialedition/mods/20200) | Adjust the cost of fast travel. |
-| Requiem | Adjust damage dealt and received, or toggle septim and quiver weight. |
+| [Select Your Season](https://www.nexusmods.com/skyrimspecialedition/mods/64278) | Choose the season you start in. You set a manual or random start date. Do this early, because the option goes away after some time has passed in game. |
+| [SunHelm](https://www.nexusmods.com/skyrimspecialedition/mods/39414) | Adjust the hunger, thirst, and fatigue rates. |
+| [Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671) | Adjust the cold rate. The slider is called Exposure Rate, on the Gameplay page. |
+| [SmoothCam](https://www.nexusmods.com/skyrimspecialedition/mods/41252) | Choose a camera preset on the Presets page. |
+| [TK Dodge](https://www.nexusmods.com/skyrimspecialedition/mods/56956) | Change the Dodge Key, or turn off the perk requirement. Our settings put dodge on Left Alt. |
+| [Fast Travel Cost](https://www.nexusmods.com/skyrimspecialedition/mods/20200) | Adjust the cost of fast travel with the Travel Cost Mult slider. |
+| Requiem | Adjust the damage you deal and take, or turn Septim Weight and Ammo Weight on or off. |
 
 #### Power attack and parry settings (F3)
 
-Open **SKSE Menu Framework** with **F3** to configure:
+Press **F3** to open **SKSE Menu Framework**. Both of these mods have a page there, and both already have a key set. Open the page to see the key or change it.
 
-- **[Simple Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/175093):** assign your power attack key.
-- **[Dual Wield Parrying SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/175387?tab=description):** assign your parry key.
+- **[Simple Power Attack](https://www.nexusmods.com/skyrimspecialedition/mods/175093):** your power attack key.
+- **[Dual Wield Parrying SKSE](https://www.nexusmods.com/skyrimspecialedition/mods/175387?tab=description):** your parry key.
 
 #### Body presets with OBody
 
-After completing character setup, press **O** and choose a body preset. You can change presets as often as you like. If clothing or armor does not resize correctly, try unequipping and re-equipping it.
+Once character setup is done, press **O** and choose a body preset. You can change presets as often as you like. If clothing or armor does not resize properly, take it off and put it back on.
 
-To change an NPC's body preset, target them at close range and press **O**.
-
-NPCs receive random body presets when first encountered, so the same NPC may look different between playthroughs.
+To change an NPC's body preset, stand close, look at them, and press **O**.
 
 ### Saving and loading
 
-**Always exit Skyrim completely and relaunch it before loading a save.** Launch through Authoria's MO2 setup, then select the save from the main menu. Returning to the main menu without closing the game does not fulfill this step.
+**Always close Skyrim completely and start it again before you load a save.** Launch through Authoria's MO2 setup, then pick the save from the main menu. Going back to the main menu without closing the game does not count.
+
+Two things the list does that you should know about:
+
+- **The base game's autosaves are turned off.** Until you turn on SSSO3, nothing saves for you. Save by hand, and do it often.
+- **You cannot save or load during combat.** The list blocks both.
 
 #### Optional, recommended: SSSO3
 
-**[Skyrim Save System Overhaul 3 (SSSO3)](https://www.nexusmods.com/skyrimspecialedition/mods/122343) is optional, but recommended.**
+**[Skyrim Save System Overhaul 3 (SSSO3)](https://www.nexusmods.com/skyrimspecialedition/mods/122343) is optional, but we recommend it.**
 
-Authoria includes the **[SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502)** to prepare your character's save profile automatically. Preparing the profile and enabling SSSO3 are separate steps.
+SSSO3 is installed but switched off until you enable it for your character. Before it will switch on, it needs a small profile file for that character. Authoria includes the **[SSSO 3 Save Monitoring Utility](https://www.nexusmods.com/skyrimspecialedition/mods/133502)** to make that file for you. Making the profile and enabling SSSO3 are two separate steps.
 
 #### Automatic profile setup
 
-1. Create your character and finish initialization. Use a character name other than **Prisoner**; the monitoring utility skips that name.
-2. Make a normal manual save through the game's menu.
-3. Exit Skyrim completely.
-4. Relaunch the game through Authoria's MO2 setup and load that save.
-5. Open SSSO3's MCM and enable it.
+1. Make your character and finish initialization. Use a character name other than **Prisoner**. The monitoring utility skips that name.
+2. Make a normal manual save from the game's menu. Make this the character's first save. The utility only reads the save file whose name starts with `Save1_`.
+3. Exit Skyrim completely. **Close MO2 as well, then open it again.**
+4. Launch the game through Authoria's MO2 setup and load that save.
+5. Open the MCM and find **Safe Save System Overhaul**. That is SSSO3's name in the menu. Turn on **Enable Mod**.
 
-The monitoring utility does not always work. If SSSO3 cannot recognize your character's profile or cannot be enabled, use the manual setup below.
+Do not skip the MO2 restart in step 3. The utility runs inside MO2 and decides which saves folder to watch when MO2 opens. On a fresh install there are no saves yet, so it watches the wrong folder until you restart MO2.
+
+You can tell it worked in two ways. The MCM page says "Encoded character name successfully checked". And the **SSSOConf** folder inside SSSO3's mod folder has a new file named after your character.
+
+The monitoring utility does not always work. If **Enable Mod** is greyed out or missing, or SSSO3 does not recognize your character's profile, use the manual setup below.
 
 <details>
 <summary><strong>Manual profile setup if automatic setup fails</strong></summary>
 
 1. Make a normal save, then exit Skyrim.
-2. Open the save folder used by your active MO2 profile. Find the save you just made.
-3. Identify the player ID in its filename using the [author's highlighted example](https://staticdelivery.nexusmods.com/mods/1704/images/70179/70179-1656195972-1044798596.jpeg). Copy the entire highlighted portion, including underscores—not the whole filename.
-4. In MO2, open SSSO3's installed mod folder and locate **SSSOConf**.
-5. Duplicate **playerid.txt**. Name the copy exactly after your character, including spaces, followed by `.txt` (for example, `Groin the Pig.txt`).
-6. Open the copy. Replace `noset` with your player ID, preserving the surrounding JSON formatting. Save it.
+2. Open the save folder used by your active MO2 profile. In your Authoria folder that is `profiles\Authoria - Requiem Reforged\saves`. Find the save you just made.
+3. Find the player ID in its filename, using the [author's highlighted example](https://staticdelivery.nexusmods.com/mods/1704/images/70179/70179-1656195972-1044798596.jpeg). Copy the whole highlighted part, underscores included. Do not copy the whole filename.
+4. In MO2, open SSSO3's installed mod folder and find **SSSOConf**.
+5. Duplicate **playerid.txt**. Name the copy exactly after your character, spaces included, followed by `.txt` (for example, `Groin the Pig.txt`).
+6. Open the copy. Replace `notset` with your player ID and leave the rest of the file as it is. Save it.
 7. Relaunch Skyrim, load your save, and enable SSSO3 in its MCM.
 
-For unsupported characters in your name, or failed name validation, the author provides **Bypass Check**: name the duplicate **bypass.txt** instead and select that option in the MCM.
+If your name has characters the file system does not support, or the name check still fails, the author provides **Bypass Check**. Put your player ID in **bypass.txt** instead, which is already in the SSSOConf folder, and turn on **Bypass Name/ID Check** in the MCM.
 
 Source: [SSSO3 author's setup instructions](https://www.nexusmods.com/skyrimspecialedition/mods/122343).
 
@@ -147,58 +243,73 @@ Source: [SSSO3 author's setup instructions](https://www.nexusmods.com/skyrimspec
 
 #### Saving with SSSO3
 
-Once SSSO3 is enabled, press **Backslash (`\`)** to request a manual save. This is the button above Enter on the intended keyboard layout.
+Once SSSO3 is enabled, press **Backslash (`\`)** to save. Campfire's build key is on Backslash too in our settings. If both fire when you press it, move one of them in its MCM. On the keyboard layout we set it up for, that is the key above Enter. Hold the key down if you want to name the save. You can change the key in SSSO3's MCM, under Save Shortcut.
 
-Use SSSO3 for ongoing save management once enabled; its author advises against mixing it with the base game's save system. 
+SSSO3 also saves on its own. With our settings it saves about every 10 minutes, when you fast travel, when you enter a hostile area, and when a new area loads. It holds a save back when the moment is risky, and it keeps your last 5 automatic saves.
+
+Once it is on, use SSSO3 for all your saving. Its author advises against mixing it with the base game's save system.
 
 #### If you choose not to use SSSO3
 
-Follow these saving and loading precautions:
+Follow these rules when you save:
 
-- **Do not save during combat.** Wait until the fight has ended.
-- **Do not save during scripted scenes.** Let the scene finish before saving.
-- **Do not save immediately after moving between cells or worldspaces**, such as entering a building or moving to another area. Allow the transition and any associated activity to finish first.
+- **Do not save during combat.** Wait until the fight has ended. The list blocks saving in combat anyway.
+- **Do not save during scripted scenes.** Let the scene finish first.
+- **Do not save right after moving between cells or worldspaces**, such as entering a building or moving to another area. Give the transition and anything it triggers time to finish.
 
-Ignoring these precautions can cause lighting problems and other incorrect game states to persist in your save. Make them part of your normal saving and loading routine.
+If you ignore these, lighting problems and other broken game states can get stuck in your save. Make the rules part of how you save and load every time.
 
 ## 2. Character and progression
 
 ### Understanding Requiem
 
-Authoria uses **Requiem - The Roleplaying Overhaul** as its foundation. Requiem changes how the world, combat, equipment, skills, and resources work. You begin as an inexperienced adventurer, and learning which fights you can handle is part of the game. Authoria changes some Requiem rules further, so use the sections later in this guide for Authoria-specific exceptions.
+Authoria is built on **Requiem - The Roleplaying Overhaul**, version **6.0.2**. Requiem changes how the world, combat, equipment, skills, and resources work. You start as a nobody, and a big part of the game is learning which fights you can take. We changed some Requiem rules on top of that, and the later sections of this guide cover those.
+
+The list also runs these Requiem add-ons, plus the Races, Birthsigns, and Magic add-ons covered below. If a Requiem wiki page disagrees with what you see in a perk tree, that is why.
+
+- **Special Feats.** Adds extra perks called feats to the skill trees. Some need a character level, others need a skill level and certain perks. Examples are Gourmet, Hunter, Staff Channeling and Shield Strike.
+- **Minor Arcana.** Makes Civil War soldiers and Forsworn tougher and better equipped. Some followers are harder to recruit, and sneaking through the Thalmor Embassy works.
+- **Stealth Redone.** Reworks the Lockpicking, Pickpocket and Sneak perks. It adds traps you can set yourself, and Assassination perks that let sneak attacks work on enemies that are normally immune.
+- **Alchemy Redone.** Home-made potions start weaker and cheaper. New recipes add elemental oils, powders and weapon oils.
+- **Weapons and Armor Redone.** Rebalances the combat perk trees. It adds throwing knives, light and heavy bows, bucklers, armor paddings, bombs and upgrade kits.
+- **Vendor tweaks.** Merchants carry more stock, and investing in a shop adds more. Wizards sell staves and more scrolls, alchemists sell more potions, and blacksmiths sell tempered gear and uncommon ingots.
+- **Resist and Regen Tweak.** Reorganises natural armor, healing and resistances for races and creatures. Flat immunities are mostly replaced by strong resistances of 25% or 50%.
+
+**If this is your first Requiem playthrough, use Easy Mode.** You pick it before you make a character. [Post-installation & Official Options](PostInstallationGuide.md) shows how.
 
 **What to expect as a beginner:**
 
 | Change | What it means for you |
 | --- | --- |
-| **The world does not reliably scale to you.** | A dangerous location may remain dangerous even if you find it early. If enemies overwhelm you, leave, improve your gear and skills, and return later. |
-| **Your first perks matter.** | Skill levels alone do not grant every practical ability. Read the first perks in the skills you plan to use; they can remove important restrictions or make your equipment effective. |
-| **Stamina is a combat resource.** | Attacking, blocking, movement, and equipment choices affect how much you can do before you tire. Do not spend your entire stamina bar closing the distance to an enemy. Keep enough to defend yourself or escape. |
-| **Heavy and light armor play differently.** | Heavy armor offers stronger physical protection, especially against arrows, but its weight makes movement and stamina management harder. Light armor offers less protection while letting you move more freely. Both benefit from their early perks; armored spellcasters also need to consider spell costs. |
-| **Enemy defenses matter.** | The same weapon or spell will not work equally well on every target. Pay attention to armor, resistances, and enemy type. Carry another way to deal damage when your usual approach is ineffective. |
+| **The world does not reliably scale to you.** | A dangerous place stays dangerous even if you find it at level 2. If enemies overwhelm you, leave, get better gear and skills, and come back later. |
+| **Your first perks matter.** | Skill levels alone do not give you every ability. Read the first perks in the skills you plan to use. They often remove a penalty or make your gear work properly. |
+| **Stamina is a combat resource.** | Attacking, blocking, moving, and your gear all cost stamina. Do not burn the whole bar closing the distance to an enemy. Keep enough to defend yourself or run. |
+| **Heavy and light armor play differently.** | Heavy armor protects better, especially against arrows, but its weight makes movement and stamina harder to manage. Light armor protects less and lets you move more freely. Both need their early perks. If you cast spells in armor, check what it does to your spell costs. |
+| **Gold and arrows have weight.** | In normal mode, septims and ammunition count toward your carry weight. In Easy Mode they weigh nothing. |
+| **Enemy defenses matter.** | The same weapon or spell will not work equally well on every target. Pay attention to armor, resistances, and enemy type, and carry a second way to deal damage. |
 
-> **Heavy armor note:** The first Heavy Armor perk prevents stamina drain while **walking**. It does **not** prevent the drain while **running**.
+> **Heavy armor note:** The first Heavy Armor perk, **Conditioning**, removes the stamina drain for wearing heavy armor. It does **not** remove the extra stamina cost of **sprinting** in it. That takes a later perk, **Relentless Onslaught**.
 
-The world can punish a straightforward charge. Before entering a fight, look at the number and type of enemies, make space to retreat, and use cover against ranged attacks. Time your attacks instead of swinging continuously; a missed swing still leaves you exposed. If your attacks barely hurt a target, that is useful information: try another weapon, spell, or tactic, or come back later. A retreat is normal progress in Requiem.
+Charging straight in gets you killed. Before a fight, count the enemies, look at what they are, leave yourself room to retreat, and use cover against archers. Time your attacks. A missed swing still leaves you open. If your hits barely hurt something, that tells you to try another weapon, spell, or tactic, or to come back later. Running away is normal in Requiem.
 
-**Prepare before a fight:** carry supplies for your build and eat a suitable [meal](#food-in-authoria). If stamina drops low, make room to recover.
+**Prepare before a fight:** carry supplies for your build and eat a suitable [meal](#food-in-authoria). If your stamina drops low, back off and let it recover.
 
-**Learn enemy types gradually.** Practice on small threats before taking on groups of bandits. A lone wolf and a pack are very different fights. Bandit archers can punish exposed approaches, so use cover and close the distance carefully. Watch for large predators while crossing open country: their attacks can knock you down. As you venture farther, prepare for specific defenses and hazards, such as poison from Falmer, fire against regenerating trolls, and suitable weapons or spells against undead. Do not treat this as a strict level order; your build and Authoria's changes will affect what you can handle.
+**Learn enemy types gradually.** Practice on small threats before you take on groups of bandits. A lone wolf and a pack are very different fights. Bandit archers punish you for walking up in the open, so use cover and close the distance carefully. Watch for large predators in open country, because their attacks can knock you down. As you go farther, prepare for specific hazards: poison from Falmer, fire for trolls that regenerate, and the right weapons or spells for undead. This is not a strict level order. Your build and our changes both affect what you can handle.
 
-**Check the Bestiary when an enemy surprises you.** Authoria includes **[The Dragonborn's Bestiary](https://www.nexusmods.com/skyrimspecialedition/mods/123521)**, which records information about creatures you encounter, including their resistances and weaknesses. Reading an entry can help you choose a better weapon, spell, or defense for the next fight. Coverage of some creatures in modded worldspaces is still a work in progress, so an entry may be missing or incomplete.
+**Check the Bestiary when an enemy surprises you.** Authoria includes **[The Dragonborn's Bestiary](https://www.nexusmods.com/skyrimspecialedition/mods/123521)**, which records what you learn about the creatures you meet, including their resistances and weaknesses. Read the entry before the rematch. Some creatures in modded worldspaces are not covered yet, so an entry may be missing or incomplete.
 
-**Some activities require training.** For example, Requiem's lockpicking uses **expertise** to determine which lock difficulty you can attempt; a higher Lockpicking skill alone does not automatically open every tier. If a lock is out of reach, look for the relevant perk, another source of expertise, or another route.
+**Some activities need training.** Lockpicking is the clearest example. Requiem uses **lockpicking expertise** to decide which locks you can even attempt, so a high Lockpicking skill alone will not open every tier. Expertise comes mostly from the Lockpicking perks. The first one, **Cheap Tricks**, gives +3 and each later mastery perk gives +2. The Thief and Tower birthsigns and the Khajiit racial trait add more. If a lock is out of reach, look for a key, a perk, or another way in. Requiem's lock bashing also works in Authoria, and we added a lock bash meter for it. Expert and Master locks cannot be bashed.
 
-Authoria uses **Requiem 6.0.2** and adds its own combat, leveling, and difficulty rules, explained below. Use Authoria's in-game descriptions for exact values, racial abilities, food effects, and controls. For more detail on Requiem, see the [beginner video](https://www.youtube.com/watch?v=fG7D8meR0cY) (which covers an older version in another modlist) and the [Requiem mod page](https://www.nexusmods.com/skyrimspecialedition/mods/60888).
+For exact values, racial abilities, food effects, and controls, trust the in-game descriptions over anything written outside the game. For more on Requiem itself, see the [beginner video](https://www.youtube.com/watch?v=fG7D8meR0cY) (it covers an older version in another modlist) and the [Requiem mod page](https://www.nexusmods.com/skyrimspecialedition/mods/60888).
 
 #### Requiem artifacts
 
-Requiem gives many unique weapons, armor pieces, and other artifacts special effects. Check the in-game description for Authoria's version.
+Requiem gives many unique weapons, armor pieces, and other artifacts special effects. Check the in-game description for the version Authoria uses.
 
 <details>
 <summary><strong>Spoilers: external artifact reference</strong></summary>
 
-[Requiem's Artifacts reference](https://github.com/ProbablyManuel/requiem/blob/main/components/documentation/src/Artifacts.md) lists item names and effects. Consult it if you want to look up a discovery; Authoria may change some details.
+[Requiem's Artifacts reference](https://github.com/ProbablyManuel/requiem/blob/main/components/documentation/src/Artifacts.md) lists item names and effects. Use it if you want to look up something you found. Authoria may change some details.
 
 </details>
 
@@ -206,56 +317,136 @@ Requiem gives many unique weapons, armor pieces, and other artifacts special eff
 
 #### Race selection: Races Redone
 
-Authoria uses **Requiem - Races Redone**. Your race affects more than appearance: races have different starting attributes, skill strengths, resistances, and abilities. Races Redone also ties some starting skills to practical proficiencies, such as being able to try certain actions without the usual first perk. You do not need to memorize the numbers, but read the description of the race you want before committing to a build. The [Races Redone article](https://www.nexusmods.com/skyrimspecialedition/articles/6669) has the full breakdown.
+Authoria uses **Requiem - Races Redone**. Your race is more than a look. Each race has its own starting attributes, skill strengths, resistances, and abilities. Races Redone also gives some races a head start in a skill. They can do its basic action without the first perk: brew potions (Argonian, Bosmer, Breton, Khajiit), recharge enchanted items (Altmer, Breton), pick Novice locks (Argonian, Khajiit), pick pockets (Bosmer, Khajiit), and sneak (Argonian, Bosmer, Dunmer, Khajiit). You do not need to memorize the numbers, but read the description of the race you want before you commit to a build. The [Races Redone article](https://www.nexusmods.com/skyrimspecialedition/articles/6669) has the full breakdown.
+
+<details>
+<summary><strong>What each race brings</strong></summary>
+
+These are the heritage and physique traits as the list ships them. Each race also has its own resistances and starting skills, which the race menu and the article cover.
+
+| Race | Trait | What it does |
+| --- | --- | --- |
+| Altmer | Cultured People | +50 magicka, 50% faster magicka regeneration, spells 10% stronger and longer. |
+| Argonian | People of the Root | Potions 10% stronger and longer, 50% faster health regeneration. Scales add 50 armor rating, claws add 5 unarmed damage, and you breathe underwater. |
+| Bosmer | Tree-Sap People | Ranged weapons deal 10% more damage with 10 more armor penetration, poisons 10% stronger, 5% faster movement, half fall damage. Can worship Y'ffre by keeping the Green Pact. |
+| Breton | Spell Knights | 10% chance to absorb the magicka from hostile spells. You do not lose magicka when hit. |
+| Dunmer | The Reclamations | Conjuration and destruction spells 10% stronger and longer. Can pray at a shrine of Azura, Boethiah, or Mephala to follow their teachings. |
+| Imperial | Star of the West | +10 health, magicka, and stamina, spells and attacks cost 5% less, prices 20% better, and nearby allies get more magicka and stamina. |
+| Khajiit | Claw-Dances | +2 lockpicking expertise, 20% better pickpocketing, 20% harder to detect, 10% faster movement, +10% critical chance. Claws add 10 unarmed damage. |
+| Nord | Children of the Sky | Shouts 10% stronger and longer, all weapons deal 10% more damage, unarmed strikes do 5 more. |
+| Orc | Pariah Folk | +100 armor rating, armor gives 10% more, +50 health, 50% stagger resistance, cannot be knocked down. |
+| Redguard | Sword Singer | +10 armor penetration with all weapons, +50 stamina, 50% faster stamina regeneration. |
+
+</details>
 
 #### Birthsigns and standing stones
 
-Authoria uses **Birthsigns Redone**. Your **birthsign** gives a lasting passive bonus chosen during character setup; activating a **standing stone** later can grant a separate power.
+Authoria uses **Birthsigns Redone**. Your **birthsign** is a permanent passive bonus that you pick during character setup. A **standing stone** you activate later gives a separate power that you can use once a day.
 
-Some signs are straightforward bonuses, while others have significant drawbacks that shape a build. Once you choose a birthsign in Authoria, you can only switch to another sign in the same group. Read the options carefully during setup. The [Birthsigns Redone article](https://www.nexusmods.com/skyrimspecialedition/articles/6668) lists the effects of each sign and stone.
+Some signs are plain bonuses. Others come with a real drawback that shapes the whole build. Once you choose a birthsign in Authoria, you can only switch to another sign in the same group. Read the options carefully during setup. The [Birthsigns Redone article](https://www.nexusmods.com/skyrimspecialedition/articles/6668) lists the effects of each sign and stone.
+
+<details>
+<summary><strong>The thirteen birthsigns</strong></summary>
+
+| Group | Sign | What it gives you |
+| --- | --- | --- |
+| Warrior | Warrior | +25 health, all weapons deal 10% more damage, unarmed strikes do 5 more, +5 armor penetration. |
+| Warrior | Lady | +20 health, magicka, and stamina, and all three regenerate 40% faster. Running and swimming do not tire you. |
+| Warrior | Lord | +150 armor rating. Magic deals 10% less damage to you. |
+| Warrior | Steed | 10% faster movement, +50 stamina. Most slowing effects do not affect you. |
+| Mage | Mage | +100 magicka. |
+| Mage | Apprentice | +100 magicka, magicka regenerates 200% faster. **Magic deals 20% more damage to you.** |
+| Mage | Atronach | +300 magicka, no magicka loss when hit, 10% chance to absorb hostile spells. **You cannot regenerate magicka on your own.** |
+| Mage | Ritual | +1 summon, spells 5% stronger and longer. **Spells cost 10% more.** |
+| Thief | Thief | Lockpicks 20% more durable, +2 lockpicking expertise, 20% better pickpocketing, 20% harder to detect, 5% critical chance, 5% chance to avoid physical damage. |
+| Thief | Lover | 10% critical chance, 10% chance to avoid physical damage, +10 Speech. |
+| Thief | Shadow | 40% harder to detect, 20% quieter movement, sneak attacks deal 25% more damage. |
+| Thief | Tower | Lockpicks 40% more durable, +4 lockpicking expertise, can pick effortless locks in plain sight, +10 Smithing. |
+| Serpent | Serpent | Potions and poisons you mix are 10% more effective. Poison deals 50% less damage to you. |
+
+</details>
 
 #### Religion: Devotion
 
-Authoria uses **Devotion** for religion. Your race affects the religious paths available to you, and your actions during play can influence your standing with a deity or pantheon. Daedric patrons can offer benefits with a cost. You do not need to manage every detail at character creation: Devotion also responds to how you play. Read your in-game choices and consult the [Devotion mod page and articles](https://www.nexusmods.com/skyrimspecialedition/mods/185531) when you want to understand a particular path.
+Authoria uses **Devotion** for religion. Your race decides which religious paths are open to you, and what you do during play moves your standing with each deity. Daedric patrons offer benefits that come with a cost. You do not have to settle everything at character creation, because Devotion keeps reacting to how you play.
+
+A startup message asks how your character came to their faith. After that, use the **Survey** power to read your standing with the gods. The **Devotion** MCM holds the settings and the path selector (**Pilgrim's Path** or **Wayfarer's Path**). Read your in-game choices, and see the [Devotion mod page and articles](https://www.nexusmods.com/skyrimspecialedition/mods/185531) when you want to understand a particular path.
 
 ### Leveling and perks
 
 #### Character experience
 
-Authoria uses **[Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)**. You gain **character XP** from quests, discovering and clearing places, defeating enemies, and some other activities such as reading and lockpicking. Using a skill raises that **skill**, but does not directly award character XP. Character levels give perk points; the skill's level determines which perks you can buy. You need both to advance a build.
+Authoria uses **[Experience](https://www.nexusmods.com/skyrimspecialedition/mods/17751)**. Leveling works differently from vanilla Skyrim, so read this part even if you know the game well.
 
-Authoria's current leveling balance makes the first character levels arrive sooner and speeds up skill practice, especially later on. It also caps trainable skill levels according to your **character level**. The cap rises by about 1.75 skill levels per character level, starting near 16; racial bonuses can shift the exact result.
+- **Character XP** comes from quests, discovering and clearing places, killing enemies, and a few other things such as reading books and lockpicking.
+- **Skill XP** still comes from using the skill. Raising a skill does **not** give character XP.
+- **Character levels** give you perk points. The **skill's level** decides which perks you can buy. You need both to build a character.
 
-For a focused character, the usual perk thresholds of **25, 50, 75, and 100** become reachable at roughly character levels **6, 20, 34, and 48**. These are landmarks, not minimums for every race or skill.
+So you cannot level up by crafting daggers or casting the same spell at a wall. Go and do things.
 
-If a skill stops improving despite continued use, check whether it has reached your current cap. Training cannot raise it further until your character levels up. Play quests, explore, or practice another useful skill instead of grinding the capped one.
+You do not have to sleep to level up. Press **U** for a character sheet if you want your stats in one place.
 
-**Skill books:** Authoria's shipped skill-book rules, based on [Reading Is Good](https://www.nexusmods.com/skyrimspecialedition/mods/42026), replace the usual instant **+1 skill level** with a permanent **4% bonus to that skill's XP gain** for each distinct book, up to five books or **20%** per skill. Reading remains worthwhile even when a skill is capped.
+<details>
+<summary><strong>What pays character XP</strong></summary>
 
-Followers do not reduce your character XP from kills. You can bring a companion without slowing the XP awarded for the content you complete together.
+| Source | XP |
+| --- | --- |
+| Finishing a main quest | 125 |
+| Finishing a Daedric, Dawnguard, or Dragonborn quest | 150 |
+| Finishing a Civil War quest | 100 |
+| Finishing a College, Companions, or Dark Brotherhood quest | 80 |
+| Finishing a Thieves Guild quest | 50 |
+| Finishing a side quest | 30 |
+| Low and medium courier missives | 15 |
+| Each quest objective | 10 |
+| Miscellaneous objectives and background quests | 0 |
+| Clearing a location | 20 to 80. Dwemer ruins and dragon lairs pay 60, Nordic ruins 40, caves and mines 20. Towns, farms, and camps pay nothing. |
+| Discovering a location | 5 to 30, and only for the interesting ones such as ruins, dragon lairs, Daedric shrines, standing stones, and Orc strongholds. Most map markers pay nothing. |
+| Killing enemies | Varies with the enemy. |
+| Reading books | A small amount. |
 
-**Optional: slower leveling.** If you want a slower pace, enable **Authoria - Slower Leveling** in the **Slower Levelling** section of MO2's User Customization area. A new game remains preferred when choosing this option. Skill practice slows down to match. The skill cap still follows your character level, so the perk landmarks above stay the same; each level just takes longer to reach.
+The level cap is 100.
+
+</details>
+
+**Skills are capped by your character level.** The cap is 16 plus 1.75 for each character level, and racial bonuses can move it a little. For a focused character, the usual perk thresholds of **25, 50, 75, and 100** become reachable at roughly character levels **6, 20, 34, and 48**. Treat those as landmarks. The exact level depends on your race and the skill.
+
+If a skill stops improving no matter how much you use it, it has probably hit the cap. You cannot raise it further until your character levels up. Play quests, explore, or work on another useful skill until you level up.
+
+Compared with older versions of the list, the first character levels arrive sooner, and skills level about 2 to 4 times faster once they are above 25.
+
+**Skill books:** Authoria's skill-book rules come from [Reading Is Good](https://www.nexusmods.com/skyrimspecialedition/mods/42026). A skill book no longer gives an instant **+1 skill level**. Each different book gives a permanent **4% bonus to that skill's XP gain** instead, up to five books or **20%** per skill. That makes books worth reading even when the skill is capped.
+
+Followers do not reduce the XP you get from kills. Bring a companion if you want one. To earn XP for a kill, you, your followers and your summons must deal at least **20%** of the enemy's health between you. If guards or other enemies do nearly all the work, you get nothing. Summoned and raised creatures never give XP. Enemies above your level give more, up to three times the normal amount.
+
+**Each level gives you 5 points** to put into health, magicka or stamina. There is no flat carry weight bonus. Requiem works out other stats from those three. Health mostly raises carry weight and two-handed damage. Stamina raises stamina regeneration, move speed and bow damage. Magicka raises magicka regeneration and magic resistance.
+
+**Optional: slower leveling.** If you want a slower pace, enable **Authoria - Slower Leveling** under the **Slower Levelling** separator in MO2, with the other customization options. Levels then take about 40% more XP (roughly 50% more early and 30% more late), and skill practice slows down to match. Turn it on before you start a new game if you can. The skill cap still follows your character level, so the perk landmarks above stay the same. Each level just takes longer to reach.
+
 #### Unarmed progression
 
-Authoria has a custom **Hand to Hand** perk tree adapted from [Hand to Hand - An Adamant Addon](https://www.nexusmods.com/skyrimspecialedition/mods/59790). It follows that mod's perk tree, but Authoria changes some values. Check the in-game perk descriptions for the exact effects in this list.
+Authoria has its own **Hand to Hand** skill and perk tree, adapted from [Hand to Hand - An Adamant Addon](https://www.nexusmods.com/skyrimspecialedition/mods/59790). It follows that mod's perk tree, but we changed some values, so go by the in-game perk descriptions.
 
-Unarmed skill increases by hitting enemies while unarmed, using vanilla-style skill leveling.
+You find Hand to Hand in the normal skills menu, between Block and Two-Handed. Its perks cost normal perk points. The skill starts at 10 (20 for Khajiit) and goes up when you hit enemies while unarmed. Hand to Hand is the one skill the level cap does not hold back. It can reach 100 at any character level.
+
+A few things outside the tree add unarmed damage as well: Khajiit and Argonian claws, the Nord racial trait, the Warrior birthsign, and heavy gauntlets once you have the Heavy Armor perk **Combat Training**.
 
 <details>
 <summary><strong>Spoilers: unarmed perks and their effects</strong></summary>
 
-| Perk | What it helps with |
-| --- | --- |
-| **Pugilist** | Increases unarmed strike damage. |
-| **Heavy Blows** | Adds Stamina and, with further investment, Magicka damage to unarmed hits. |
-| **Rapid Strikes** | Makes unarmed attacks faster. |
-| **Brace** | Reduces incoming weapon and spell damage while both hands are empty. |
-| **Brawler's Stance** | Makes unarmed power attacks cheaper and improves their stagger. |
-| **Overwhelm** | Increases unarmed power-attack damage. |
-| **Knockdown Punch** | Gives unarmed power attacks a chance to knock enemies down. |
-| **Fists of Fury** | Rewards repeated unarmed attacks against the same target. |
+| Perk | Skill needed | What it does |
+| --- | --- | --- |
+| **Pugilist** | 10, then 50 | Unarmed attacks deal 10% more damage, then 25%. |
+| **Light Feet** | 20, then 70 | You move 5% faster while unarmed, then 10%. |
+| **Brawler's Stance** | 30, then 60 | Unarmed power attacks deal 10% more damage, then 20%. |
+| **Heavy Blows** | 40, then 90 | Unarmed attacks deal Stamina damage. The second rank deals more and stops the enemy from regenerating Stamina for 5 seconds. |
+| **Momentum** | 40, then 70 | Unarmed attacks are 10% faster, then 20%. |
+| **Overwhelm** | 40 | Unarmed power attacks deal 20% extra damage to targets who are power attacking, drawing a bow, or casting a spell. |
+| **Brace** | 70 | You resist 10% of all incoming damage while unarmed. |
+| **Finisher** | 80 | Unarmed power attacks deal 20% extra damage to targets below half Health. |
+| **Knockout** | 100 | Unarmed power attacks have a 10% chance to knock down enemies below half Health. |
 
-Several perks have multiple ranks. This table describes their purpose without using the original mod's numbers, because Authoria has its own balance.
+These are Authoria's own numbers, not the original mod's.
 
 </details>
 
@@ -263,20 +454,26 @@ Several perks have multiple ranks. This table describes their purpose without us
 
 #### Playing a vampire
 
-Requiem makes vampirism a powerful but demanding choice. You can contract **Sanguinare Vampiris** while fighting vampires; if it is not cured during its incubation period, it develops into vampirism after roughly three in-game days. The Dawnguard questline offers another route to becoming a **Vampire Lord**. Check your active effects after a vampire fight if you did not intend to turn.
+Requiem makes vampirism powerful and demanding. You can catch **Sanguinare Vampiris** while fighting vampires. If you do not cure it, it turns into vampirism after three in-game days. While you carry it, healing spells do not work on you. The Dawnguard questline offers another route, to becoming a **Vampire Lord**. **Check your active effects after every vampire fight** if you do not want to turn.
 
-Vampires gain supernatural abilities but must manage feeding and hostile environments. In Requiem, sunlight drains attributes over time, and holy ground such as temples suppresses vampire powers and causes harm. Authoria lets **hooded vampires** avoid the sun's effects. A hooded vampire enemy can still be dangerous in daylight. Authoria's vampire enemies are strong **mid- to late-game encounters**; do not approach a lair as an early-game bandit camp.
+As a vampire you gain supernatural abilities, and you have to manage three things:
 
-Authoria removes blood elixirs from enemy drops. Instead, [Vampire Feeding Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/47225) gives vampires more direct ways to feed. To try feeding from a **recently killed enemy**, use **Shift+Q** while targeting the body. Feeding on a corpse is not guaranteed to fully satisfy hunger; the mod can give only a small restorative sip. Its page also describes feeding from vulnerable or unaware living targets.
+- **Blood.** A vampire who has fed recently is at full strength. The longer you go without feeding, the weaker you get. The stages are Sated Thirst, Longing for Blood, Overwhelming Thirst, and Painful Thirst.
+- **Sunlight.** Sunlight burns you and drains your attributes over time. It weakens you badly but will not kill you outright, and it is milder when the sun is low or behind clouds. In Authoria the sun does not affect you while you **wear a hood** or **stand in the shade**. Shade detection is rough. It works best under a roof and is unreliable in the shadow of a tree or a mountain.
+- **Holy ground.** Temples and other places of worship suppress your vampire powers and hurt you.
 
-Treat **silver**, **sun-enchanted weapons and gear**, and even **sun-themed healing spells** as hazards when you are a vampire. Do not assume an item or spell is safe because it normally helps a living character.
+Vampire enemies in Authoria are strong **mid- to late-game encounters**. Do not treat a vampire lair like an early bandit camp. A hooded vampire is still dangerous in daylight.
 
-**Seeking a cure:** Authoria includes [Seeking the Cure](https://www.nexusmods.com/skyrimspecialedition/mods/85923), which changes *Rising at Dawn* into a one-time story. As a vampire, ask **Urag at the College of Winterhold** about a cure or visit **Falion's house in Morthal** directly.
+We removed blood elixirs from enemy drops. [Vampire Feeding Tweaks](https://www.nexusmods.com/skyrimspecialedition/mods/47225) gives you more direct ways to feed instead. To feed from a **recently killed enemy**, look at the body so the loot menu shows and press **Shift+Q**. A corpse will not always satisfy your hunger fully. Sometimes you only get a small sip. The mod page also describes feeding from vulnerable or unaware living targets.
+
+Treat **silver**, **sun-enchanted weapons and gear**, and even **sun-themed healing spells** as hazards when you are a vampire. In Authoria, all sun spells and sun weapons hurt vampires, and that includes you when you are the one holding them. While you have one equipped you lose 10 health every second. Dawnguard weapons and armor count too. Do not assume an item or spell is safe just because it helps a living character.
+
+**Seeking a cure:** Authoria includes [Seeking the Cure](https://www.nexusmods.com/skyrimspecialedition/mods/85923), which changes *Rising at Dawn* into a one-time story. As a vampire, ask **Urag at the College of Winterhold** about a cure or go straight to **Falion's house in Morthal**.
 
 <details>
 <summary><strong>Spoilers: Seeking the Cure outcome</strong></summary>
 
-Falion's ritual ultimately fails, so **do not plan on it curing your character**. Decide whether you want to remain a vampire before committing to a character built around it.
+Falion's ritual ultimately fails, so **do not plan on it curing your character**. Decide whether you want to stay a vampire before you commit to a character built around it.
 
 </details>
 
@@ -284,15 +481,25 @@ Falion's ritual ultimately fails, so **do not plan on it curing your character**
 
 You can become a werewolf through the **Companions** questline.
 
-Requiem's werewolf system remains in place in Authoria without notable custom changes. Lycanthropy provides benefits even in human form, including extra health, stamina, and carrying capacity, while increasing spell costs and making poison more dangerous. Beast form is a strong melee option, but its poison weakness is more severe. Plan around that vulnerability rather than treating transformation as an answer to every fight.
+We left Requiem's werewolf system as it is, without notable custom changes. Lycanthropy helps you even in human form: 50 more health, 50 more stamina, 25 more carry weight, harder unarmed hits, and immunity to disease. In return your spells cost more and you lose 50 poison resistance. Beast form is a strong melee option with its own perk tree, and feeding on the fallen heals you. Its poison weakness is much worse than in human form, and silver oils, powders, and bombs are made to hurt lycanthropes. Plan around those weaknesses. Transforming will not win every fight for you.
 
 ## 3. Survival and crafting
 
 ### Food in Authoria
 
-Authoria replaces Requiem's food system with the **3Tweaks food system**. This is the **only 3Tweaks change** ported into the list; advice about 3Tweaks' other systems does not apply just because the food system is present.
+Authoria replaces Requiem's food system with the **3Tweaks food system**. In MO2 the mod is called Requiem - Foods And Ingestibles Matter. This is the **only 3Tweaks change** ported into the list, so advice about 3Tweaks' other systems does not apply here.
 
-Meals give lasting benefits, so keep one suited to your character active when you travel or fight. A stamina-focused meal can help a physical fighter, while another meal may better serve a mage. Snacks give smaller, shorter benefits. **Food effects in the same category do not stack:** eating another meal replaces your current meal's effects. Check the food's in-game description before eating, especially if you already have a useful meal active.
+Keep a meal active when you travel or fight. Every food says what it is at the start of its description:
+
+- **Main course.** The big bonus. It lasts about an hour of real time. A stamina meal helps a fighter, a magicka meal helps a mage.
+- **Snack.** A smaller bonus that lasts about 15 minutes.
+- **Drink.** Helps stamina or magicka regeneration.
+- **Weak alcohol.** A short bonus that takes the place of your drink.
+- **Strong alcohol.** A short, strong bonus that replaces your meal, snack and drink at once.
+
+**You can have one main course, one snack and one drink active together.** A second item of the same kind replaces the first. Alcohol makes you drunk. Two weak drinks or one strong drink are enough to cancel your main course and your drink, and a penalty follows when the bonus ends. Snacks are not affected by drinking. Vampires get nothing from normal food. Read the description before you eat, especially if you already have a good meal running.
+
+Cook your meat. Raw food makes you sick and gives you nothing, unless you are an **Argonian, Khajiit, Orc or Bosmer**. Those four can eat it safely and get its full benefit.
 
 For exact effects and recipes, see the [3BFTweaks food documentation](https://sites.google.com/view/3bftweaksrequiem/character/food?authuser=0).
 
@@ -300,53 +507,79 @@ For exact effects and recipes, see the [3BFTweaks food documentation](https://si
 
 #### Hunger, thirst, cold, and camping
 
-Authoria uses [SunHelm](https://www.nexusmods.com/skyrimspecialedition/mods/39414) to track hunger, thirst, and fatigue. Eat, drink, and sleep during longer journeys instead of waiting for penalties to become severe. SunHelm also offers disease and survival features; Authoria applies small balance changes to fit Requiem. The food **benefits** described in [Food in Authoria](#food-in-authoria) come from 3Tweaks, while SunHelm handles the need to eat.
+Authoria uses [SunHelm](https://www.nexusmods.com/skyrimspecialedition/mods/39414) to track hunger, thirst, and fatigue. Eat, drink, and sleep on long trips. If you wait until the penalties are severe, they will hurt you in the next fight. SunHelm also adds its own diseases, and we made small balance changes so it fits Requiem.
 
-[Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671) makes exposure to cold a practical travel concern. Weather, wetness, clothing, shelter, and time spent outside matter, and Authoria's setup accounts for the seasons. Prepare warm gear and a route to shelter before a long trip through cold regions. [Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) lets you gather fuel, build fires, and set up tents so you can warm up, cook, and rest away from an inn. These systems work together: a camp can turn a risky journey into a manageable one.
+A few things to know:
+
+- Press **Semicolon (`;`)** to fill your water bottles.
+- Needs pause while you are in combat or in dialogue.
+- Easy Mode slows hunger, thirst, and fatigue.
+- The food **benefits** in [Food in Authoria](#food-in-authoria) come from 3Tweaks. SunHelm only handles the need to eat.
+- SunHelm's own cold system is turned off. Cold is Frostfall's job.
+
+[Frostfall](https://www.nexusmods.com/skyrimspecialedition/mods/671) makes cold a real travel problem. Weather, being wet, your clothing, shelter, and time spent outside all count, and our setup follows the seasons. Pack warm gear and know where the next shelter is before a long trip through a cold region.
+
+[Campfire](https://www.nexusmods.com/skyrimspecialedition/mods/667) lets you gather fuel, build fires, and set up tents, so you can warm up, cook, and rest away from an inn. Press **Backslash (`\`)** to build a campfire and **Right Bracket (`]`)** to pitch a tent. A camp can turn a risky trip into a manageable one. Camping inside a town is illegal and gets you a bounty.
 
 #### Hunting and fishing
 
-With [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943), taking the **pelt** from a dead animal skins it. If you want to carry the whole animal instead, target its body and press **Shift+Q**; Authoria's [Carry Your Carcasses](https://www.nexusmods.com/skyrimspecialedition/mods/62628) setup lets you take it with you for later processing or sale. Choose before looting the pelt if you want the intact carcass.
+With [Simple Hunting Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/95943), taking the **pelt** from a dead animal skins it. Skinning takes some game time, and less as you get more practice.
 
-[Simple Fishing Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/103440) improves first- and third-person fishing and replaces repetitive fishing-quest dialogue; its optional bait requirement can be managed in its MCM. [Fancy Fishing](https://www.nexusmods.com/skyrimspecialedition/mods/89352) adds convenience settings and a catch minigame, which **Authoria enables by default**. Check its MCM to change the fishing challenge.
+To carry the whole animal instead, look at the body, hold **Shift**, and press **Q**. Our [Carry Your Carcasses](https://www.nexusmods.com/skyrimspecialedition/mods/62628) setup shows it on your character. **Decide before you take the pelt.** Once the animal is skinned you no longer have an intact carcass.
+
+While you carry a carcass, hunters, butchers, innkeepers, and blacksmiths get a dialogue option to buy it.
+
+[Simple Fishing Overhaul](https://www.nexusmods.com/skyrimspecialedition/mods/103440) improves first- and third-person fishing and replaces the repetitive fishing-quest dialogue. Bait is required by default. You can turn that off in its MCM.
+
+[Fancy Fishing](https://www.nexusmods.com/skyrimspecialedition/mods/89352) adds convenience settings and a catch minigame. In the minigame, a fish icon moves up and down a bar, and you keep your green box on it by pressing your **move forward** key. If the minigame does not show up when you fish, switch it on in the Fancy Fishing MCM. You can set how hard it is there too.
 
 #### Wounds
 
-Authoria uses [Wounds - Simplified](https://www.nexusmods.com/skyrimspecialedition/mods/147567). A hard fight can leave injuries such as bruises, cuts, broken bones, or a concussion, with penalties beyond the health you lost. Check your active effects after combat; simply refilling health may not resolve an injury. The simplified system allows injuries to heal over time and provides cure-injury and cure-infection potions, while infection can prevent natural healing. In Authoria, the vanilla **Close Wounds** spell replaces the mod's custom injury-healing spell.
+Authoria uses [Wounds - Simplified](https://www.nexusmods.com/skyrimspecialedition/mods/147567). A hard fight can leave you with bruises, cuts, broken bones, or a concussion, and each one has its own penalty on top of the health you lost. **Refilling your health does not fix an injury.** Check your active effects after a fight.
 
-If you do not want injuries in your playthrough, set **injury chance to 0%** in the Wounds MCM.
+You have three ways to deal with an injury:
+
+- Wait. Injuries heal on their own over time.
+- Drink a **Potion of Cure Injury**. Apothecaries stock several, and general goods merchants and the Khajiit caravans carry one.
+- Cast **Close Wounds**. In Authoria this vanilla Restoration spell heals injuries. It replaces the mod's own injury-healing spell.
+
+There are no wound healers to pay in this list.
+
+Infection is turned off by default. If you turn it on in the MCM, an infected character stops healing naturally until the infection is cured. A **Potion of Cure Infection** or a Cure Disease potion does that.
+
+If you do not want injuries at all, set **Base Injury Chance** to **0** in the Wounds MCM.
 
 #### Dirt and blood
 
-[Dirt and Blood](https://www.nexusmods.com/skyrimspecialedition/mods/38886) makes your character visibly dirty over time and bloodied after fights; NPCs can also show blood. This is mainly a visual immersion feature. Authoria adds a bathing hotkey, but using it is optional: **swimming or standing in the rain cleans you just as effectively** in this list. You do not need to stop adventuring just to use a bathing animation.
+[Dirt and Blood](https://www.nexusmods.com/skyrimspecialedition/mods/38886) makes your character dirty over time and bloody after fights. NPCs can show blood too. This is mostly a visual feature.
 
-You can also ask an innkeeper for a paid bath through [Simple Inn Bath](https://www.nexusmods.com/skyrimspecialedition/mods/49014). This is a roleplaying option, not a requirement for staying clean.
+Press **N** to bathe and **Apostrophe (`'`)** to bathe your followers. If the game tells you soap is required, make some at a cooking pot or buy it from a general goods merchant, and stand in shallow water. You never have to. **Swimming or standing in the rain cleans you just as well** in this list, so you do not need to stop adventuring for a bathing animation.
+
+You can also buy a bath at an inn through [Simple Inn Bath](https://www.nexusmods.com/skyrimspecialedition/mods/49014). Ask the innkeeper if they have somewhere you could take a bath. It costs 35 gold, and there is soap in the chest. This is for roleplay. You do not need it to stay clean.
 
 ### Crafting and equipment services
 
 #### Learning Smithing from books
 
-Authoria includes **[Requiem - Reading Teaches Smithing Perks](https://www.nexusmods.com/skyrimspecialedition/mods/160683)**. When you **read** a Requiem smithing book and have the required Smithing skill level, it automatically unlocks the matching perk. Simply carrying the book is not the same as reading it. If your skill is still too low, keep the book and read it again after you reach the requirement.
+Authoria includes **[Requiem - Reading Teaches Smithing Perks](https://www.nexusmods.com/skyrimspecialedition/mods/160683)**. **Read** a Requiem smithing book while you have the Smithing skill its perk needs, and the perk unlocks on its own. It does not cost a perk point. Carrying the book is not enough. If your skill is still too low, keep the book and read it again once you reach the requirement. The books need Smithing 25 (Scale Armors, Dwarven), 50 (Elven, Orcish, Arcane Craftsmanship), 75 (Glass, Ebony) or 100 (Draconic, Daedric). **Advanced Blacksmithing** and **Legendary Blacksmithing** have no book. Take those two with perk points.
 
-**Daedric armor can only be crafted at night**, even after you learn Daedric Smithing. If the recipe is missing during the day, try the forge again at night.
+**Daedric gear can only be forged late at night**, even after you learn Daedric Smithing. The recipes only show up after 11 PM. If they are missing, wait until then and open the forge again.
 
-The table below gives **one example location** for each book, confirmed for Authoria. Some books can also be bought from merchants or found elsewhere.
+Each book below has **one example location**, confirmed for Authoria. Some books are also sold by merchants or turn up elsewhere.
 
 <details>
 <summary><strong>Spoilers: smithing books and where to find them</strong></summary>
 
 | Smithing perk | Book to read | Example location |
 | --- | --- | --- |
-| Craftsmanship | **The Craftsman's Manual** | Often carried by blacksmiths or sold by general goods merchants. |
-| Advanced Light Smithing | **An Introduction to Scale Armors** | On a table at the forge in **Embershard Mine**. |
-| Elven Smithing | **About Elven Craftsmanship** | Often sold by **Calcelmo** in Understone Keep, Markarth. |
+| Craftsmanship | **The Craftsman's Manual** | Sold by every blacksmith. |
+| Advanced Light Smithing | **An Introduction to Scale Armors** | On a table at the forge in **Embershard Mine**. Also sold by the blacksmiths in Whiterun and Markarth. |
+| Elven Smithing | **About Elven Craftsmanship** | Sold by **Calcelmo** in Understone Keep, Markarth, and by **Urag** at the College of Winterhold. |
 | Dwarven Smithing | **The Art of Dwarven Blacksmithing** | On a stone table near Calcelmo's arcane enchanter in Understone Keep, Markarth. |
-| Orcish Smithing | **An Almanac of Orcish Blacksmithing** | On a table in a wooden storage shed at **Cracked Tusk Keep**. |
-| Nordic Smithing | **Art of the Nordic Blacksmiths** | Sold by **Eorlund Gray-Mane** at the Skyforge in Whiterun. |
-| Morrowind Smithing | **Blacksmithing of Morrowind** | Sold by **Brand-Shei** in Riften. |
+| Orcish Smithing | **The Almanac of Orcish Blacksmithing** | In a wooden storage shed at **Cracked Tusk Keep**. Also sold by the blacksmiths in the Orc strongholds. |
 | Arcane Craftsmanship | **Arcane Craftsmanship** | Reward from **Balimund** in Riften for completing *Stoking the Flames*. |
 | Glass Smithing | **An Introduction to Malachite** | On a table in **Steamscorch Mine**. |
-| Ebony Smithing | **Harder than Steel - How to Work with Ebony** | On a shelf in a wooden storage shed at **Narzulbur**. |
+| Ebony Smithing | **Harder than Steel - How to work with Ebony** | In a wooden storage shed at **Narzulbur**. The Narzulbur blacksmith also sells it. |
 | Draconic Blacksmithing | **The Compendium of Draconic Armor** | On a table in **Sky Haven Temple**, reached during *Alduin's Wall*. |
 | Daedric Smithing | **Daedric Craftsmanship** | In a Master-locked chest at the **Shrine of Mehrunes Dagon**, reached during *Pieces of the Past*. |
 
@@ -354,17 +587,27 @@ The table below gives **one example location** for each book, confirmed for Auth
 
 #### Crafting clothing with looms
 
-Authoria uses **[Threads of the North](https://www.nexusmods.com/skyrimspecialedition/mods/175676)**, which lets you craft clothing at **looms** instead of looking for clothing recipes at a forge or tanning rack. You can find looms in cities and several towns, including Riverwood. **Most clothing recipes become available with Craftsmanship**, the first Smithing perk. At a loom, you can also turn linen wraps into thread spools used by clothing recipes.
+Authoria uses **[Threads of the North](https://www.nexusmods.com/skyrimspecialedition/mods/175676)**. You craft clothing at a **loom**, so stop looking for clothing recipes at the forge or the tanning rack. **Most clothing recipes need Craftsmanship**, the first Smithing perk. At a loom you can also turn linen wraps into the thread spools that clothing recipes use.
+
+Looms are in Markarth, Riften, Solitude, Whiterun (two of them), Windhelm, and Winterhold. You will also find one in Dawnstar, Falkreath, Morthal, Raven Rock, Ivarstead, Karthwasten, Riverwood, Rorikstead, and Shor's Stone.
 
 #### Smithing services and enchanting limits
 
-With [Honed Metal](https://www.nexusmods.com/skyrimspecialedition/mods/61015), you can pay a blacksmith to **craft or improve equipment** instead of investing in every Smithing perk yourself. A smith's skill affects what they can make and how well they can improve it; a more capable smith may cost more. Authoria rebalances these prices. **Honed Metal's enchanting services are disabled** in this list, so visit a smith for equipment work, not an enchanter for a paid enchantment.
+With [Honed Metal](https://www.nexusmods.com/skyrimspecialedition/mods/61015), you can pay a blacksmith to **craft or improve equipment**, so you do not have to take every Smithing perk yourself. A smith's skill affects what they can make and how well they can improve it, and a more capable smith may cost more. We raised these prices. If you lack the materials, the smith supplies them at double their price, and that adds waiting time. Crafting takes about four hours and tempering about two, longer when the smith has to find materials. No courier brings you word, so go back and ask. A few master smiths, such as Eorlund Gray-Mane, only take orders once you have earned their trust. **Honed Metal's enchanting services are disabled** in this list. Go to a smith for equipment work. Enchanters will not sell you an enchantment.
 
-For balance, armor pieces that use **nonstandard body slots** cannot be enchanted. If an accessory or extra armor layer does not appear as an enchanting option, its slot may be intentionally excluded.
+For balance, armor pieces that use **nonstandard body slots** cannot be enchanted. If an accessory or an extra armor layer is missing from the enchanting table, its slot is probably excluded on purpose.
+
+#### Selling and protecting your gear
+
+**Favorite what you want to keep.** A favorited item does not show up for sale, cannot be used as crafting material, cannot be disenchanted, and cannot be used in alchemy. An item you are wearing is protected the same way if you only have one of it. You can still drop it or give it to a follower.
+
+If you try to sell something you enchanted yourself, or a piece of gear you have equipped, the game asks you to confirm first.
+
+The old and foreign coins from C.O.I.N. are not septims. Take them to a **general goods merchant** during opening hours and ask **"Can I exchange coins for Septims?"** Then pick the coin type. The merchant takes all your coins of that type at once, up to the gold they have. Blacksmiths, innkeepers and other specialists do not exchange coins.
 
 #### Making arrows on the road
 
-[Fletching - Craft Arrows Anywhere](https://www.nexusmods.com/skyrimspecialedition/mods/55212) lets you make arrows while traveling through its **Fletching** power, without returning to a forge. You still need the materials. Authoria adjusts the recipes to match Requiem's crafting balance.
+[Fletching - Craft Arrows Anywhere](https://www.nexusmods.com/skyrimspecialedition/mods/55212) gives you a **Fletching** power when you start the game. Use it to make arrows on the road without going back to a forge. You still need the materials. We adjusted the recipes to match Requiem's crafting balance.
 
 ## 4. Combat, magic, and recovery
 
@@ -377,33 +620,80 @@ Authoria's combat overhaul uses:
 - **Sekiro Combat S**
 - **Stances NG**
 
+#### Combat controls at a glance
+
+Press **F11** in game to see every key. These are the ones you need in a fight.
+
+| Action | Keyboard and mouse | Controller |
+| --- | --- | --- |
+| Dodge | **Left Alt** | **B** |
+| Power attack | **Front side mouse button** | **RB** |
+| Lock on to a target | **Middle mouse button** | **Click the right stick** |
+| Cycle stance | **X** | **D-pad Up** |
+| Health potion | **0** | See F11 |
+| Stamina potion | **Minus (`-`)** | See F11 |
+| Magicka potion | **Equals (`=`)** | See F11 |
+| Item and spell wheel (Wheeler) | **G** | **LB** |
+
+Power attacks have their own key in this list. Holding the attack button does not do one. You need enough stamina to pay for one, or it will not go through.
+
+Controller mods are off by default. Turn them on in MO2 first, as described in [Controller support](PostInstallationGuide.md#controller-support-optional).
+
 #### Unlocking dodge
 
-Dodging unlocks with **Dodging** in the **Evasion** tree for light-armor users, or **Relentless Onslaught** in the **Heavy Armor** tree for heavy-armor users. Until you take the relevant perk, you cannot dodge in normal mode. This requirement does not apply in Easy Mode. You can also disable the perk requirement in TK Dodge's MCM.
+You cannot dodge until you take a perk for it. Light-armor characters need **Dodge** in the **Evasion** tree. Heavy-armor characters need **Relentless Onslaught** in the **Heavy Armor** tree.
+
+Easy Mode drops this requirement. You can also turn the perk requirement off in TK Dodge's MCM.
+
+Dodges are steps, not rolls. On keyboard you have to be moving in a direction to dodge. Standing still and pressing the key does nothing. Each dodge costs 10 stamina. You cannot dodge while sneaking.
 
 #### Blocking and timed blocks
 
-Authoria uses **Sekiro Combat S** for timed blocking. This ability unlocks with **Experienced Blocking**, the **second perk in the Block tree**. You can still use ordinary blocking before taking that perk.
+Authoria uses **Sekiro Combat S** for timed blocking. It unlocks with **Experienced Blocking**, the **second perk in the Block tree**. That perk needs Block 20 and Improved Blocking. Ordinary blocking works before you take that perk.
 
-The timing is demanding: a successful timed block has a **0.1-second window**. Treat it as a skill to practice, rather than something you need to rely on in your melee fights.
+To do a timed block, raise your block just before the hit lands. The window is **0.15 seconds** from the moment your guard goes up, so holding block early does not count. You need a weapon or a shield in your hands. It does not work unarmed.
+
+When you get it right, you get stamina back equal to your Block skill, and the attacker loses the same amount. An attacker who is almost out of stamina staggers instead. You also earn extra Block experience.
+
+Enemies play by the same rule. A human enemy with Experienced Blocking can timed-block your attacks and drain your stamina. In Easy Mode enemies lose this, and you keep it.
+
+The timing is hard. Practice it, but do not build your melee fights around landing it every time.
+
+If you dual wield, you have no normal block. Dual Wield Parrying SKSE gives you a parry key for that. See the link at the end of this section to find or change it.
 
 #### Bow Rapid Combo V3
 
-Authoria includes [Bow Rapid Combo V3](https://www.nexusmods.com/skyrimspecialedition/mods/89308), which adds faster bow attacks and a charged **Power Shot**. Its rapid shot uses the **bow-bash input**. In Authoria, this quick-shot ability unlocks with the **Quick Shot** perk; the charged ability unlocks with the **Power Shot** perk. If an action does not work, check that you have its perk before changing controls.
+Authoria includes [Bow Rapid Combo V3](https://www.nexusmods.com/skyrimspecialedition/mods/89308), which adds faster bow attacks and a charged **Power Shot**. Its rapid shot uses the **bow-bash input**.
 
-For Power Shot, keep charging until the visual effect appears, then release. The mod's white effect marks a critical shot; charging to the red effect makes that critical hit stronger. **Bow melee attacks with daggers are disabled.**
+Both abilities are locked behind perks:
+
+- The rapid shots, and the kicks and sprint attacks you can do with a bow in hand, unlock with the **second rank of Quick Shot** (the one that gives +100% draw speed). The first rank is not enough.
+- The charged shot unlocks with the **Power Shot** perk.
+
+If an action does not work, check that you have its perk before you change your controls.
+
+For Power Shot, keep charging until the visual effect appears, then release. The white effect marks a critical shot. Charging on to the red effect makes that critical hit stronger. **Bow melee attacks with daggers are disabled.**
 
 #### Switching stances
 
-Press **X** to cycle through stances. Stances only change your **moveset**; switching between them grants no other gameplay benefit.
+Press **X** to cycle through stances. There are three: **Bear**, **Wolf**, and **Hawk**. Stances only change your **moveset**. Switching between them gives no other gameplay benefit, so pick the animations you like.
 
 For dodge, power attack, and parry configuration, see [First-session settings and controls](#first-session-settings-and-controls).
+
+#### Other things that change a fight
+
+A few mods in the list change combat without adding a key:
+
+- **Aim for the head.** With Locational Damage, a hit to the head does 1.75 times the health damage and can interrupt the target. This counts for arrows too.
+- **Weapons can clash.** With Parrying RPG, if you and an enemy swing at the same time and the weapons meet, the attack bounces off and does no damage. A stronger fighter, a bigger weapon, or a power attack can push through a weaker one.
+- **Dead enemies drop what they were holding.** A weapon that was drawn and any shield fall to the ground next to the body. A weapon that was still sheathed stays on the body. Gear left on the ground is removed after 14 in-game days.
+- **Your weapon has to connect.** Precision gives melee accurate weapon collisions, so a swing hits what the weapon actually touches.
 
 ### Magic in Authoria
 
 #### Requiem - Magic Redone
 
-**[Requiem - Magic Redone](https://www.nexusmods.com/skyrimspecialedition/mods/59302)** is the foundation for spellcasting in Authoria. It expands and rebalances Requiem's spells and perk trees, including spell strength, Magicka costs, casting times, staves, scrolls, and enchantments. The five schools have more distinct choices:
+**[Requiem - Magic Redone](https://www.nexusmods.com/skyrimspecialedition/mods/59302)** is the base for spellcasting in Authoria. It expands and rebalances Requiem's spells and perk trees: spell strength, Magicka costs, casting times, staves, scrolls, and enchantments. Each of the five schools has more choices of its own:
 
 | School | Beginner's view |
 | --- | --- |
@@ -413,23 +703,34 @@ For dodge, power attack, and parry configuration, see [First-session settings an
 | **Illusion** | Manipulating perception and behavior, with shadow-themed options. Resistance and target type matter. |
 | **Restoration** | Healing and cures, wards, and offensive tools against undead and other enemies. |
 
-Choose an early school or two and read their **specialization perks** before buying many tomes. Perks can improve a particular damage element, summon family, or spell category, so two mages in the same school need not play alike. A spell's cost, casting time, and effect can differ from vanilla Skyrim or a spell pack's standalone page. 
+Pick one or two schools early and read their **specialization perks** before you buy a pile of tomes. Perks can improve one damage element, one family of summons, or one category of spell, so two mages in the same school can play very differently. A spell's cost, casting time, and effect can differ from vanilla Skyrim and from what a spell pack's own page says.
 
-Some self- and target-cast versions can be learned together from one tome; check what the tome teaches before buying another copy.
+A few rules apply to every school:
 
-**Illusion works differently from base Requiem:** Magic Redone removes its special upkeep and empowering rules. You pay a normal casting cost, can gain dual-casting through a perk, and must contend with targets that resist mind-affecting spells. If a control spell fails, improve your Illusion skill or perks, use a more suitable spell, or choose a different target.
+- Stronger spells take longer to cast, from a quarter of a second for Novice spells up to 1.25 seconds for Master spells. Ritual spells take 3 seconds.
+- Higher-tier spells hit much harder but cost more Magicka for what they do.
+- Concentration spells do their damage over time. You have to keep the stream on the target.
+- Dual-casting gives 2.2 times the strength or duration for twice the cost.
 
-**Restoration is more than healing:** its sun and turning spells are useful against undead, while poison spells target the living. Wards block incoming magic and provide physical protection; [360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225) extends their coverage around you.
+Many spells come in a self-cast and a target-cast version, and one tome teaches both. Check what a tome teaches before you buy another copy.
+
+**Illusion works differently from base Requiem:** Magic Redone removes its special upkeep and empowering rules. You pay a normal casting cost and can gain dual-casting through a perk. Targets can resist mind-affecting spells. The check happens once, when the spell lands. High-level enemies, enemies with a lot of magicka, and enemies with magic resistance are the hardest to affect. Your Illusion skill, your Illusion perks and dual-casting make your spells harder to resist. When a spell fails, a message tells you how resistant the target is. If it says the target is immune, pick a different target.
+
+**Restoration is more than healing:** its sun and turning spells work against undead, and its poison spells work against the living. Wards block incoming magic and give physical protection. [360 Ward](https://www.nexusmods.com/skyrimspecialedition/mods/156225) extends their coverage all around you.
 
 ##### Staves and scrolls
 
-**Staves and scrolls have their own progression.** Magic Redone adds staff, wand, battlestaff, and scroll versions of many spells. Staves can reduce the cost of spells from their school while wielded; wands are lighter but have fewer charges and do not give that cost reduction.
+**Staves and scrolls have their own progression.** Magic Redone adds staff, wand, battlestaff, and scroll versions of many spells. A staff makes spells from its school cheaper while you hold it. Wands are lighter, but they have fewer charges and do not give that cost reduction.
 
-To craft a staff or scroll, you generally need to know its spell and invest in the relevant **Enchanting perks**. Staves are made at a forge; a portable scroll-crafting tool is sold by mage merchants. Magic-school perks and Enchanting can also improve these items. For the full spell, perk, and crafting breakdown, use the [Magic Redone mod page](https://www.nexusmods.com/skyrimspecialedition/mods/59302) and its linked documentation; **Authoria's in-game descriptions take precedence** where its balance differs.
+To craft a staff or scroll, you need to know its spell and have the matching **Enchanting perk**. Staves are made at a forge from a blank staff and a filled soul gem. For scrolls, buy a **Scroll Crafting Tool** from a mage merchant and activate it to open the scroll menu. Scrolls cost rolls of paper and filled soul gem fragments. The tool also grinds filled soul gems into fragments and turns ruined books into paper. Your magic-school perks and your Enchanting skill also make these items stronger.
+
+For the full spell, perk, and crafting breakdown, use the [Magic Redone mod page](https://www.nexusmods.com/skyrimspecialedition/mods/59302) and its linked documentation. **Authoria's in-game descriptions take precedence** where our balance differs.
 
 #### Additional spell packs
 
-Authoria also includes broad spell packs—[Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/1090) adds spells across the schools, while [Triumvirate](https://www.nexusmods.com/skyrimspecialedition/mods/39170) builds themed druid, shadow mage, warlock, cleric, and shaman styles. More focused packs add blood, frost, holy, sound, weapon-enchantment, and nature-themed magic. Authoria rebalances these additions around **Requiem - Magic Redone**; their individual pages describe the original spells, but the in-game versions govern your playthrough.
+Authoria also includes two broad spell packs. [Apocalypse](https://www.nexusmods.com/skyrimspecialedition/mods/1090) adds spells across the schools, and [Triumvirate](https://www.nexusmods.com/skyrimspecialedition/mods/39170) builds themed druid, shadow mage, warlock, cleric, and shaman styles. Smaller packs add blood, frost, holy, sound, weapon-enchantment, and nature-themed magic.
+
+We rebalanced all of them around **Requiem - Magic Redone**. Their own pages describe the original spells. What you see in game is what counts.
 
 <details>
 <summary><strong>Included spell packs and what they add</strong></summary>
@@ -438,7 +739,7 @@ Authoria also includes broad spell packs—[Apocalypse](https://www.nexusmods.co
 | --- | --- |
 | [Abyssal Tides Magic](https://www.nexusmods.com/skyrimspecialedition/mods/97892) | Forbidden, dark magic. |
 | [Ancient Blood Magic II](https://www.nexusmods.com/skyrimspecialedition/mods/115106) | Blood-themed spells. |
-| [Winter Wonderland Magic](https://www.nexusmods.com/skyrimspecialedition/mods/93871) | More frost spells. |
+| [Winter Wonderland - Illusion](https://www.nexusmods.com/skyrimspecialedition/mods/108653) | Winter-themed Illusion spells. |
 | [Constellation Magic](https://www.nexusmods.com/skyrimspecialedition/mods/92104) | Cosmic-themed fire magic. |
 | [Dark Hierophant Magic](https://www.nexusmods.com/skyrimspecialedition/mods/108499) | Advanced shadow-and-light spells. |
 | [Holy Templar Magic](https://www.nexusmods.com/skyrimspecialedition/mods/113360) | Offensive Restoration magic. |
@@ -451,15 +752,32 @@ Authoria also includes broad spell packs—[Apocalypse](https://www.nexusmods.co
 
 #### Learning a spell
 
-With [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514), finding a spell tome begins a **study session** rather than instantly teaching the spell. Study time depends on the spell and your character; a comfortable place to sit and enough time to rest make learning easier to plan. Progress on a tome can carry over to another copy of the same book, but starting a **different** tome before finishing may discard the earlier study progress. Finish one spell before switching to another, and account for the time and survival needs that study consumes.
+With [Immersive Spell Learning - DESTified](https://www.nexusmods.com/skyrimspecialedition/mods/45514), opening a spell tome starts a **study session**. You do not learn the spell on the spot. A prompt shows roughly how long the spell will take and asks how many hours you want to study now.
+
+- Study time depends on the spell's level and your skill in its school. In our setup, sitting down or studying somewhere comfortable does not make it faster.
+- You do not have to carry the tome. Leave it at home and pick up where you stopped. Any other copy of the same tome continues your progress.
+- **You can only study one spell at a time.** If you open a **different** tome before you finish, the game warns you, and going ahead throws away your progress on the first spell. Finish one spell before you start another.
+- Studying makes you tired. Plan for the hours it takes, and for food, water, and sleep afterward.
 
 ### Bard gameplay
 
-Authoria combines [Skyrim's Got Talent](https://www.nexusmods.com/skyrimspecialedition/mods/50357), [Become a Bard](https://www.nexusmods.com/skyrimspecialedition/mods/2303), and [Bards Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/47994) with custom tweaks. The result is a gradual bard path: you start as an inexperienced performer, practice each instrument, and can work toward studying at the Bards College. Performance also contributes to **Speech** progression. Some followers react to your music, and Authoria lets you move while playing.
+Authoria combines [Skyrim's Got Talent](https://www.nexusmods.com/skyrimspecialedition/mods/50357), [Become a Bard](https://www.nexusmods.com/skyrimspecialedition/mods/2303), and [Bards Reborn](https://www.nexusmods.com/skyrimspecialedition/mods/47994) with our own tweaks. The result is a slow bard path. You start as a bad performer, practice each instrument, and can work toward studying at the Bards College. Performing also raises **Speech**. Some followers react to your music, and you can move while you play.
 
-To begin, **select an instrument in your inventory** or use Authoria's instrument hotkey. The generic instrument power has been removed. Playing improves your talent with that instrument. At the **maximum Skyrim's Got Talent level**, you can choose a song through Become a Bard's song menu. Authoria removes Skyrim's Got Talent's gameplay buffs and debuffs; learn **Bards Reborn spellsongs** from its spellbooks for musical effects instead. Activating an instrument shows the spellsongs you have learned, bypassing the usual instrument-skill check for those spellsongs.
+To begin, **select an instrument in your inventory**. The generic instrument power has been removed. Playing an instrument raises your talent with that instrument, up to 100.
 
-**Spy quest start:** Reach **mastery level 50** with any instrument.
+If you want a hotkey, bind one yourself. Open the Become a Bard MCM, go to **Options**, and set **Quick-Play Instrument (Hotkey)**. It has no key until you do. The hotkey always plays something at random that suits your skill. To pick a song, activate the instrument itself.
+
+Press **Z** to stop a song early.
+
+How well you play depends on your talent with the instrument:
+
+- Below 46, you play badly, and the crowd lets you know.
+- Below 26, taverns and jarls pay you nothing for a gig.
+- At 100, the **maximum Skyrim's Got Talent level**, you can choose any song through Become a Bard's song menu.
+
+We removed Skyrim's Got Talent's gameplay buffs and debuffs. For musical effects, learn **Bards Reborn spellsongs** from its spellbooks. Activating an instrument shows the spellsongs you have learned, and it skips the usual instrument-skill check for them.
+
+**Spy quest start:** Reach **level 50** with any instrument and earn a bard reputation of **Experienced**, **Well-Known** or **Renowned**. The quest starts after your next performance once you have both.
 
 <details>
 <summary><strong>Spoilers: bard progression and unlocks</strong></summary>
@@ -468,19 +786,28 @@ To begin, **select an instrument in your inventory** or use Authoria's instrumen
 
 | Goal | Requirement |
 | --- | --- |
-| Pass the Bards College instrument performance tests | Raise **any one instrument above level 26**. |
-| Craft songbooks | Join the **Bards College** and have **more than 46 talent**. Placed songbooks have been disabled, so learn them through the available crafting route. |
-| Unlock spellsong recipes | Reach **level 86** with any instrument. |
+| Get paid for tavern and jarl gigs | Raise **any one instrument to level 26**. |
+| Pass a Bards College instrument test | Raise **that instrument to level 26**. |
+| Craft songbooks | Join the **Bards College** and reach **level 46** with the instrument the songbook is for. Most are lute songbooks. The basic Lute, Drum and Flute songbooks need level 50. Placed songbooks have been disabled, so crafting is the way to get them. |
+| Unlock spellsong recipes | Reach **level 86** with any instrument. One spellsong, the Chant of Sovngarde, needs level 100. |
 
-Learning a **Become a Bard songbook** can make its song available to choose when your skill is high enough. You do not have to wait until maximum talent to start learning songs; maximum talent opens the broader Become a Bard selection. Authoria's songbook rules above take precedence over the requirements on the individual mod pages.
+Reading a **Become a Bard songbook** teaches it. Once you have learned one, activating the instrument lets you choose its songs, and your skill still decides how well you play them. You do not have to wait for maximum talent to start learning songs. Maximum talent opens the full Become a Bard selection. Where our songbook rules above differ from the individual mod pages, ours apply.
 
 </details>
 
 ### Death and recovery
 
-Authoria uses [Shadow of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/65136) as an **alternative death** system. In most areas, defeat sends you to a nearby safe place, often just outside the dungeon where you fell. Some in-game time passes, and you leave **some gold** at the place of your defeat. You can return to collect it if the route is safe enough. The mod's Nemesis system and its associated debuffs are disabled in Authoria, so you do not need to hunt a rival or remove a lasting penalty after each defeat.
+Authoria uses [Shadow of Skyrim](https://www.nexusmods.com/skyrimspecialedition/mods/65136) as an **alternative death** system. In most areas, losing a fight does not kill you. You wake up in a nearby safe place, often just outside the dungeon where you fell. Up to three in-game hours pass. With our settings you keep your gold, your weapons, and your armor.
 
-Some areas cannot use this recovery flow. This includes certain **VICN quest worldspaces** and places that display a warning about death. There, dying returns you to the **main menu** instead of respawning. Keep a suitable save before entering those areas and follow the [saving and loading guidance](#saving-and-loading) when you resume.
+The mod's Nemesis system and its debuffs are turned off in Authoria. You do not have to hunt a rival or clear a lasting penalty after each defeat.
+
+**Some areas do not let you respawn.** There, dying is a normal death and returns you to the **main menu**. This includes:
+
+- certain **VICN quest worldspaces**
+- places that display a warning about death
+- a few vanilla areas, such as the Soul Cairn, Apocrypha, the Throat of the World, the Aetherium Forge, and Reachwater Rock
+
+Make a save you can rely on before you enter those areas, and follow the [saving and loading guidance](#saving-and-loading) when you resume.
 
 ## 5. Travel and exploration
 
@@ -488,76 +815,117 @@ Some areas cannot use this recovery flow. This includes certain **VICN quest wor
 
 #### Getting around Skyrim
 
-**Map fast travel costs gold** in Authoria through [Fast Travel Cost](https://www.nexusmods.com/skyrimspecialedition/mods/20200). If you would rather travel through the world, [Carriage and Ferry Travel Overhaul (CFTO)](https://www.nexusmods.com/skyrimspecialedition/mods/8379) expands the carriage network to more settlements and adds ferries along northern shores, Solstheim, and some lakes. Ask a carriage driver or ferryman for the destinations available from that stop; ferries serve places along their waterway rather than every inland town.
+**Fast travel from the map works, but it costs gold.** [Fast Travel Cost](https://www.nexusmods.com/skyrimspecialedition/mods/20200) charges you when you arrive, and a longer trip costs more. If you cannot cover the fare, it takes the gold you have and keeps the rest as a **Fast Travel Debt** that is added to your next trip. You can change the rate or turn the debt off in the mod's MCM.
 
-[FROTT](https://www.nexusmods.com/skyrimspecialedition/mods/118890) adjusts CFTO's **carriage fares** according to route distance, obstacles, and the state of the civil war. A route may become cheaper after the road is made safer. FROTT does not recalculate ferry fares in the same way.
+If you would rather travel through the world, [Carriage and Ferry Travel Overhaul (CFTO)](https://www.nexusmods.com/skyrimspecialedition/mods/8379) expands the carriage network to more settlements and adds ferries along northern shores, Solstheim, and some lakes. Ask a carriage driver or ferryman which destinations they serve from that stop. Ferries only go to places on their own waterway, so do not expect one to take you to an inland town.
 
-At many inns, [Wait Carriage in Inns](https://www.nexusmods.com/skyrimspecialedition/mods/83044) offers another option: ask the **innkeeper** to call a carriage, sit and wait for the driver, then speak to the driver and pay for your destination. Authoria adjusts these inn-carriage prices to match its FROTT-balanced carriage economy. This option is especially useful when you are far from a normal carriage stop.
+The ferry networks are:
+
+- **North coast:** Solitude, Solitude Lighthouse, Dragon Bridge, Morthal, Dawnstar, Frostflow Lighthouse, Winterhold, Windhelm. 50 gold.
+- **Lake Honrich:** Riften, Heartwood Mill, Ivarstead. 30 gold.
+- **Lake Ilinalta:** Brittleshin Pass, the Guardian Stones, Half-Moon Mill, Ilinalta's Deep. 30 gold, 50 to Ilinalta's Deep.
+- **Solstheim:** Raven Rock, Tel Mithryn, Skaal Village, Bujold's Retreat. 50 gold.
+
+Some stops are drop off only, with no ferryman to take you back. Windstad Manor, Lakeview Manor and Honeyside join their networks once you own and build them. After you pay for a carriage, your followers walk to it and one climbs on. Sit on the carriage yourself to leave.
+
+[FROTT](https://www.nexusmods.com/skyrimspecialedition/mods/118890) sets CFTO's **carriage fares** by how far the route is, what sits along the road, and how the civil war is going:
+
+- Fares start at double the base rate. They go up to triple once you join the Legion or the Stormcloaks, and drop to the base rate when the war is settled.
+- A bandit camp or a military fort close to the road adds to the fare. Clear the bandit camp and that charge goes away. The charge for a fort goes away when the war is over.
+- After a change like that, the new prices can take a few minutes of game time to show up.
+- Ferries keep their own prices. The free carriages at Hearthfire homes stay free.
+
+At many inns, [Wait Carriage in Inns](https://www.nexusmods.com/skyrimspecialedition/mods/83044) gives you another way to get a ride. Ask the **innkeeper** if you can wait for a carriage in the inn, sit and wait for the driver, then talk to the driver and pay for your destination. We changed these prices to follow the same FROTT logic as normal carriages. This helps most when you are far from a carriage stop.
 
 #### Travel tools
 
-With [Auto Move](https://www.nexusmods.com/skyrimspecialedition/mods/42845), place a marker on your map and press **Right Ctrl** to have your character move toward it hands-free. This is travel through the world, so remain attentive to enemies, terrain, and exposure.
+**Auto walk: Right Ctrl.** With [Auto Move](https://www.nexusmods.com/skyrimspecialedition/mods/42845), place a marker on your map and press **Right Ctrl**. Your character walks toward it hands-free. You are still out in the world while this happens, so watch for enemies, bad terrain, and the cold.
 
-[Paraglider - ONE](https://www.nexusmods.com/skyrimspecialedition/mods/134795) let you glide from high places after acquiring the paraglider. Authoria uses the introduction in which a person falls near **Falkreath**. Read his journal for the lead.
+**Horse whistle: H.** Press **H** to call your horse.
+
+**Climbing: Jump.** With SkyParkour, walk up to a ledge and press your **Jump** key to climb or vault it. Hold Jump in the air to grab a ledge. Each move costs stamina, and you cannot do it with none left.
+
+**Light: L.** We combine [Lights On](https://www.nexusmods.com/skyrimspecialedition/mods/85575) with [Handheld Lanterns - HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/135973). With a basic lantern in your inventory, press **L** to turn its light on or off. You cannot craft a basic lantern, so pick one up when you find one. If you want the handheld lantern instead, craft it at a forge. It costs **1 Lantern and 1 Dwarven Oil** and needs the **Craftsmanship** perk. The recipe only shows while you carry a lantern.
+
+**Paraglider.** [Paraglider - ONE](https://www.nexusmods.com/skyrimspecialedition/mods/134795) lets you glide from high places once you have the paraglider. We use the introduction where a man falls out of the sky near **Falkreath**. Read his journal for the lead.
 
 <details>
 <summary><strong>Spoilers: paraglider location and use</strong></summary>
 
-The paraglider is on the mountain above **Angi's Camp**. The base mod uses the interact key while falling to deploy it. Practice somewhere forgiving before relying on it over a lethal drop.
+The paraglider is on the mountain above **Angi's Camp**. The journal calls the spot a flight platform next to a gazebo, up in the Jerall Mountains. The base mod uses the interact key while falling to deploy it. Practice somewhere forgiving before you trust it over a lethal drop.
 
 </details>
 
-For light while traveling, Authoria combines [Lights On](https://www.nexusmods.com/skyrimspecialedition/mods/85575) with [Handheld Lanterns - HDT-SMP](https://www.nexusmods.com/skyrimspecialedition/mods/135973). With a basic lantern in your inventory, press **L** to turn its light on or off. You can craft Authoria's handheld lantern variant at a forge **when you have a lantern in your inventory**.
-
 #### Buying a home
 
-Save substantially more gold before planning to buy a house. Authoria raises house prices above Requiem's usual costs, generally into the **50,000–80,000 septim** range. Check the actual price with the seller before making it a short-term goal.
+[Mirele Bismath](https://www.nexusmods.com/skyrimspecialedition/mods/93817), a mage tower above Lake Ilinalta near the Guardian Stones, is for sale at the sign by its door for **100,000 gold**. It has every crafting station and sorts your loot for you.
+
+Houses cost much more here than in Requiem. Save up before you make one a goal:
+
+| City | Price |
+| --- | --- |
+| Whiterun | 50,000 |
+| Riften | 60,000 |
+| Markarth | 65,000 |
+| Windhelm | 75,000 |
+| Solitude | 80,000 |
+
+Check the price with the seller before you plan around it.
 
 ### Quests and exploration
 
-Authoria expands many familiar quests as well as adding new ones. A familiar objective may now have another solution, and some quests have new conditions before they appear. **Requiem 6.0.2 also changes some vanilla quest requirements**; do not assume a quest is broken just because its usual prompt has not appeared. Some starts trigger only after you change location or level up, so meeting a requirement may not produce an immediate notification.
+We expanded a lot of familiar quests and added new ones. A quest you know may have another way to finish it, and some quests need something from you before they show up. **Requiem 6.0.2 also changes some vanilla quest requirements.** If the usual prompt has not appeared, the quest is probably not broken. Some starts only fire when you change location or level up, so you may meet a requirement and get no message right away.
 
 #### Early-game jobs and bounties
 
-For manageable work before major questlines, check the noticeboards from [Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576) in Skyrim's hold capitals. They offer local deliveries, gathering, hunting, retrieval, and combat jobs. **Read the destination and objective before accepting:** a delivery may be easy, while an enemy camp may be beyond your current build.
+For work you can handle before the big questlines, check the noticeboards from [Missives](https://www.nexusmods.com/skyrimspecialedition/mods/17576). All nine hold capitals have one, and the five walled cities have one outside the gate and one inside. Raven Rock, Stonehollow on Wyrmstooth, Bruma, and Ben Erai have boards with local jobs too. They offer local deliveries, gathering, hunting, retrieval, and combat jobs. Most of what gets posted is on the easy end. **Read the destination and the objective before you accept.** A delivery may be easy, and an enemy camp may be more than your build can take right now.
 
-[Headhunter - Bounties Redone](https://www.nexusmods.com/skyrimspecialedition/mods/51847) changes how combat bounties are completed. Defeating a target is not always enough: search the body for proof to turn in, or, for some weakened bandit leaders, capture and deliver the target to a guard.
+[Headhunter - Bounties Redone](https://www.nexusmods.com/skyrimspecialedition/mods/51847) changes how combat bounties are finished. Killing the target is not enough:
+
+- **Take proof from the body.** That is the head of a bandit or Forsworn leader, the head of a giant, or the skull of a dragon.
+- **Or bring the leader in alive.** A bandit or Forsworn leader can be captured instead. Take the prisoner to a guard.
+- Then collect the bounty from the Jarl or the steward.
 
 #### Riverwood and early favors
 
-- **The Golden Claw:** Ask Lucan Valerius at the Riverwood Trader about the stolen claw. The shop is visibly [in disarray after the robbery](https://www.nexusmods.com/skyrimspecialedition/mods/63631); you can offer to help clean it.
+- **The Golden Claw:** Ask Lucan Valerius at the Riverwood Trader about the stolen claw. The shop is visibly [in disarray after the robbery](https://www.nexusmods.com/skyrimspecialedition/mods/63631), and you can offer to help clean it.
 
   <details>
   <summary><strong>Spoilers: The Golden Claw choices and rewards</strong></summary>
 
-  Once you recover the claw, you can [return it and later buy it from Lucan](https://www.nexusmods.com/skyrimspecialedition/mods/24689), or [lie and keep it](https://www.nexusmods.com/skyrimspecialedition/mods/50581), giving up Lucan's reward and goodwill.
+  Once you recover the claw, you can [return it and later buy it from Lucan](https://www.nexusmods.com/skyrimspecialedition/mods/24689), or [lie and keep it](https://www.nexusmods.com/skyrimspecialedition/mods/50581). If you lie, you give up Lucan's reward and his goodwill.
 
   </details>
 
-- **Local favors:** Speak directly to residents to ask for work; several favors **no longer start just because you enter an area**. [Small favors have separate journal entries](https://www.nexusmods.com/skyrimspecialedition/mods/73903), so accepting one need not crowd out another. [More miscellaneous jobs count as favors](https://www.nexusmods.com/skyrimspecialedition/mods/121610) when you are helping people toward a hold's thaneship.
+- **Local favors:** Talk to residents and ask for work. [Each kind of favor is its own quest in each town](https://www.nexusmods.com/skyrimspecialedition/mods/73903), so you can hold several at once and taking one does not push another out. [More small jobs count as favors](https://www.nexusmods.com/skyrimspecialedition/mods/121610) toward a hold's thaneship. Bounties count too, as help for the Jarl's steward.
 
 #### Start gates that may surprise you
 
-These are **quest start requirements**, not recommended levels for winning the fights. Several Daedric quests still need their usual book, rumor, visitor, or location trigger after you reach the level.
+These are **requirements for a quest to start**. They are not the level we think you should be to win the fights. Several Daedric quests still need their usual book, rumor, visitor, or location trigger after you reach the level.
 
-**In My Time of Need:** Finish the main quest **Dragon Rising** before this quest becomes available. The Alik'r world encounter has no conditions and can occur before the quest unlocks.
+**In My Time of Need:** Finish the main quest **Dragon Rising** before this quest becomes available. The Alik'r world encounter has no conditions and can happen before the quest unlocks.
 
 | Quest | When its usual start becomes available in Authoria |
 | --- | --- |
-| *Missing in Action* | Level **15**; the Whiterun argument scene is delayed. |
-| *Boethiah's Calling*, *The Break of Dawn*, *The Cursed Tribe*, *The Only Cure*, *The House of Horrors*, *The Whispering Door* and *Deathbrand* | Level **20**, plus the quest's usual trigger and any additional conditions described below. |
-| *Discerning the Transmundane* | Level **20** for the independent start, with its usual quest-stage requirement. The main quest can also lead you to Septimus. |
+| *Missing in Action* | Level **15**. The Whiterun argument scene is delayed until then. |
+| *Boethiah's Calling*, *The Break of Dawn*, *The Cursed Tribe*, *The Only Cure*, *The House of Horrors*, *The Whispering Door* and *Deathbrand* | Level **20**, plus the quest's usual trigger and any extra conditions described below. |
+| *Discerning the Transmundane* | You can start it at any level. The second half waits for level **20**: after you bring Septimus the lexicon, he does not contact you again until then. |
 | *A Daedra's Best Friend* | Level **25** before Barbas's quest begins. |
-| *Dawnguard* | Level **30** before guards begin mentioning the Dawnguard. |
+| *Dawnguard* | Level **30** before guards begin mentioning the Dawnguard. Walking to Fort Dawnguard earlier does not start it. |
+| Giant bounty from an innkeeper or steward | Level **20**. |
+| Dragon bounty | Level **10**, and dragons must have returned. |
+| Companions: *Rescue Mission* | Level **18**. |
 
-*Dragonborn* can also be started by going to **Solstheim**. *The Ebony Warrior* starts at **level 50**, with alternate completion-based triggers below.
+*Dragonborn* can also be started by going to **Solstheim**. *The Ebony Warrior* starts at **level 50**, or earlier through the quests listed below.
+
+**Vampires do not raid towns.** The random vampire attacks from Dawnguard are off, so you will not lose shopkeepers to them.
 
 <details>
 <summary><strong>Spoilers: quest-completion start gates</strong></summary>
 
 | Quest | Completion-based start requirements |
 | --- | --- |
-| *Dragonborn* (cultist ambush) | Requires the usual progress in *The Throat of the World* (quest stage 160 or later), plus either completion of *Dragonslayer* or already being on Solstheim. |
+| *Dragonborn* (cultist ambush) | Needs *The Way of the Voice* at quest stage 160 or later, plus either *Dragonslayer* completed or you already being on Solstheim. |
 | *The Ebony Warrior* | Level **50**, **or** complete *Dragonslayer*, Dawnguard's *Kindred Judgment*, or *At the Summit of Apocrypha*. |
 
 </details>
@@ -571,16 +939,20 @@ The entries below explain the added choices for several of these quests.
   <details>
   <summary><strong>Spoilers: College quest progression</strong></summary>
 
-  After *First Lessons*, [seven short lessons from the College's teachers](https://www.nexusmods.com/skyrimspecialedition/mods/66666) come before *Under Saarthal*. They can be completed in any order, so the main College story is not stuck when Tolfdir does not immediately send you to the excavation.
+  After *First Lessons*, [seven short lessons from the College's teachers](https://www.nexusmods.com/skyrimspecialedition/mods/66666) come before *Under Saarthal*. You can do them in any order. If Tolfdir does not send you to the excavation right away, the main College story is not stuck. He is waiting for the lessons.
 
   </details>
 
-- **Thieves Guild:** Find Brynjolf in Riften's marketplace. [He no longer recruits every newcomer on sight](https://www.nexusmods.com/skyrimspecialedition/mods/33256). Check the mod's MCM for the requirements to start *A Chance Arrangement*.
+- **Thieves Guild:** Find Brynjolf in Riften's marketplace. [He no longer recruits every newcomer on sight](https://www.nexusmods.com/skyrimspecialedition/mods/33256). If you have never stolen anything, the questline does not start at all. Check the mod's MCM for what you need before *A Chance Arrangement*. As shipped, the mod wants **Sneak 25, 25 pockets picked, and 250 items stolen**, all three.
 
   <details>
   <summary><strong>Spoilers: Thieves Guild progression and main-quest workaround</strong></summary>
 
-  Later, *Dampened Spirits* and *Scoundrel's Folly* require radiant jobs for Delvin or Vex. Check the mod's MCM for the job requirements; failing the earlier guild quest can double the requirement for *Dampened Spirits*. If the main quest sends you to Riften for *A Cornered Rat* before you qualify for Brynjolf's help, ask **Keerava at the Bee and Barb** instead. [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669) adds dialogue and alternate choices during the guild story, particularly around the Nightingales and Skeleton Key; take him along if you want to see those scenes.
+  Later, *Dampened Spirits* and *Scoundrel's Folly* need radiant jobs for Delvin or Vex first. As shipped that is 10 jobs, then 20 jobs in total, and the MCM shows the current numbers. If you fail the earlier guild quest, the number for *Dampened Spirits* can double.
+
+  If the main quest sends you to Riften for *A Cornered Rat* before you qualify for Brynjolf's help, ask **Keerava at the Bee and Barb** instead. You do not need to steal anything to get past that step.
+
+  [Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669) adds dialogue and alternate choices during the guild story, mostly around the Nightingales and the Skeleton Key. Take him along if you want to see those scenes.
 
   </details>
 
@@ -589,16 +961,18 @@ The entries below explain the added choices for several of these quests.
   <details>
   <summary><strong>Spoilers: Dark Brotherhood choices and Penitus Oculatus recruitment</strong></summary>
 
-  At Honorhall Orphanage in Riften, you can [investigate Grelod and have her arrested](https://www.nexusmods.com/skyrimspecialedition/mods/80974) rather than kill her, but that route closes the normal way into the Dark Brotherhood. If you instead begin the Brotherhood story and choose to destroy it, [speak to Commander Maro](https://www.nexusmods.com/skyrimspecialedition/mods/21061) afterward to join the Penitus Oculatus; complete *The Jagged Crown* first if his follow-up is unavailable.
+  At Honorhall Orphanage in Riften, you can [investigate Grelod and have her arrested](https://www.nexusmods.com/skyrimspecialedition/mods/80974) through the Riften guards instead of killing her. **That route closes the Dark Brotherhood for good, and with it the choice to destroy the Brotherhood and join the Penitus Oculatus.** To keep those open, kill Grelod yourself, tell Aventus, then sleep. If she is already arrested and you have not told Aventus yet, you can still kill her in the Riften jail.
+
+  If you start the Brotherhood story and choose to destroy it, [speak to Commander Maro](https://www.nexusmods.com/skyrimspecialedition/mods/21061) afterward to join the Penitus Oculatus. If you are not with the Legion, or have not started *The Jagged Crown* for them, he shows a warning first. Choose **Yes** to join. If you choose **No**, ask him again when you are ready. The mod warns you before you join: if you join and the Stormcloaks later win the civil war, Stormcloak and Penitus Oculatus soldiers will fight each other in Dragon Bridge.
 
   </details>
 
-- **Diplomatic Immunity:** Wait for the main quest to send you to the Thalmor Embassy. Attacking it early can disrupt the main quest.
+- **Diplomatic Immunity:** Wait for the main quest to send you to the Thalmor Embassy. **Attacking it early can disrupt the main quest.**
 
   <details>
   <summary><strong>Spoilers: Diplomatic Immunity alternate route</strong></summary>
 
-  You can [assault it](https://www.nexusmods.com/skyrimspecialedition/mods/104936) instead of entering through the party.
+  When the journal tells you to meet Delphine in Riverwood, it also offers the other choice. You can [assault the embassy](https://www.nexusmods.com/skyrimspecialedition/mods/104936) instead of going in through the party. If you skip the party, Malborn is still put in place and the dragon mounds still start.
 
   </details>
 
@@ -607,55 +981,55 @@ The entries below explain the added choices for several of these quests.
   <details>
   <summary><strong>Spoilers: main-quest decision</strong></summary>
 
-  Later in the main quest, the Blades ask you to kill him. [Additional dialogue and choices](https://www.nexusmods.com/skyrimspecialedition/mods/51711) let you refuse and still work with the Blades, so you do not have to decide immediately from the vanilla quest prompt.
+  Later in the main quest, the Blades ask you to kill him. [Additional dialogue and choices](https://www.nexusmods.com/skyrimspecialedition/mods/51711) let you refuse and still work with the Blades, so you do not have to decide the moment the vanilla prompt appears.
 
   </details>
 
-- **The Jagged Crown and the Skyforge:** The Civil War leads you to the crown through your chosen faction.
+- **The Jagged Crown and the Skyforge:** The Civil War leads you to the crown through the side you chose.
 
   <details>
   <summary><strong>Spoilers: Civil War outcome and Skyforge additions</strong></summary>
 
-  [Ulfric or Elisif later wears it](https://www.nexusmods.com/skyrimspecialedition/mods/28962). Joining the Companions at Jorrvaskr introduces the Skyforge, where [Eorlund and the Companions have more related dialogue and crafting details](https://www.nexusmods.com/skyrimspecialedition/mods/144420).
+  [Ulfric or Elisif later wears it](https://www.nexusmods.com/skyrimspecialedition/mods/28962). Joining the Companions at Jorrvaskr introduces the Skyforge, where [Eorlund and the Companions have more related dialogue and crafting details](https://www.nexusmods.com/skyrimspecialedition/mods/144420). Standing near the Skyforge also gives you a bonus when you improve weapons and armor.
 
   </details>
 
-- **Companions initiation:** Join at **Jorrvaskr**.
+- **Companions initiation:** Join at **Jorrvaskr**. Early on, their radiant jobs only send you to bandit camps. Other targets open up as you level.
 
   <details>
   <summary><strong>Spoilers: Companions initiation step</strong></summary>
 
-  When *Take Up Arms* sends you to Vilkas, the sparring step is optional in Authoria. Speak with **Kodlak or Vilkas** to continue if you do not want to spar.
+  When *Take Up Arms* sends you to Vilkas, the sparring step is optional in Authoria. If you do not want to spar, tell **Vilkas** so when you talk to him. He hands you his sword for Eorlund and the quest moves on.
 
   </details>
 
-- **Dragons in the open world:** Encounter timing depends on main-quest progress.
+- **Dragons in the open world:** When they show up depends on main-quest progress.
 
   <details>
   <summary><strong>Spoilers: random dragon encounter timing</strong></summary>
 
-  Random dragon encounters and location-based dragon attacks become available after the main quest's *A Blade in the Dark* and stop late in *Dragonslayer*. Location-based attacks do not retain vanilla's level-10 minimum. Choosing an alternate start and postponing the main quest therefore also postpones these encounters.
+  Random dragon encounters and dragon attacks on towns start after the main quest's *A Blade in the Dark* and stop late in *Dragonslayer*. Town attacks do not keep vanilla's level-10 minimum. If you pick an alternate start and put off the main quest, you put off the dragons too.
 
   </details>
 
 #### Daedric quests and the Saints and Seducers
 
-- **Saints and Seducers:** This is a longer Shivering Isles story in place of the Creation Club's short quest. To [start the expanded version](https://www.nexusmods.com/skyrimspecialedition/mods/72772), reach level **20**, finish *The Mind of Madness*, then sleep for **six in-game hours** or leave and re-enter Solitude. The original Creation Club start is not the reliable guide here.
+- **Saints and Seducers:** This is a longer Shivering Isles story that replaces the Creation Club's short quest. To [start the expanded version](https://www.nexusmods.com/skyrimspecialedition/mods/72772), reach level **20**, finish *The Mind of Madness*, then sleep for **six in-game hours** or leave and re-enter Solitude. Do not go by the original Creation Club start.
 - **The Whispering Door:** From **level 20**, ask Hulda at the Bannered Mare about rumors in Dragonsreach, then speak with Balgruuf's son Nelkir.
 
   <details>
   <summary><strong>Spoilers: The Whispering Door choices</strong></summary>
 
-  [Expanded conversations](https://www.nexusmods.com/skyrimspecialedition/mods/76606) let you involve Balgruuf and decide what to do with the Ebony Blade instead of simply taking it.
+  [Expanded conversations](https://www.nexusmods.com/skyrimspecialedition/mods/76606) let you warn Balgruuf, and then decide what to do with the Ebony Blade. You can get rid of it instead of taking it.
 
   </details>
 
-- **The Cursed Tribe:** Largashbur, southwest of Riften, no longer provides a simple automatic start. Once you are at least **level 20** and are an Orc or have earned **Blood-Kin** status, [ask the chief of another Orc stronghold](https://www.nexusmods.com/skyrimspecialedition/mods/171220) about Largashbur, read the letter, and go there.
+- **The Cursed Tribe:** Largashbur, southwest of Riften, no longer hands you the quest when you walk up. Once you are at least **level 20** and are an Orc or have earned **Blood-Kin** status, [ask the chief of another Orc stronghold](https://www.nexusmods.com/skyrimspecialedition/mods/171220) whether anything is happening at the other strongholds. That is Chief Larak, Chief Burguk, or Chief Mauhulakh. Read the letter he gives you and go to Largashbur.
 
   <details>
   <summary><strong>Spoilers: The Cursed Tribe alternate solution</strong></summary>
 
-  Knowing *Bane of the Undead* opens an alternate way to lift Yamarz's curse.
+  Knowing *Bane of the Undead*, or carrying a scroll of it, opens another way to lift the curse. Yamarz lives, and you get an amulet from Atub instead of **Volendrung**.
 
   </details>
 
@@ -664,7 +1038,7 @@ The entries below explain the added choices for several of these quests.
   <details>
   <summary><strong>Spoilers: The Only Cure investigation and choices</strong></summary>
 
-  [His journal and new choices](https://www.nexusmods.com/skyrimspecialedition/mods/57683) allow you to investigate the plague and deal with it without pledging yourself to Peryite.
+  [His journal and new choices](https://www.nexusmods.com/skyrimspecialedition/mods/57683) let you investigate the plague and deal with it without pledging yourself to Peryite. You can refuse him outright, and you can destroy his altar.
 
   </details>
 
@@ -673,7 +1047,7 @@ The entries below explain the added choices for several of these quests.
   <details>
   <summary><strong>Spoilers: The House of Horrors alternate route</strong></summary>
 
-  The [expanded quest](https://www.nexusmods.com/skyrimspecialedition/mods/57285) gives you a route to resist Molag Bal rather than follow his orders.
+  The [expanded quest](https://www.nexusmods.com/skyrimspecialedition/mods/57285) gives you a way to resist Molag Bal instead of following his orders.
 
   </details>
 
@@ -682,11 +1056,11 @@ The entries below explain the added choices for several of these quests.
   <details>
   <summary><strong>Spoilers: The Taste of Death choices</strong></summary>
 
-  [Additional choices](https://www.nexusmods.com/skyrimspecialedition/mods/123173) let you turn against Eola and the cult instead of completing Namira's ritual.
+  [Additional choices](https://www.nexusmods.com/skyrimspecialedition/mods/123173) let you turn against Eola and the cult instead of completing Namira's ritual. If the **Ring of Namira** does nothing the first time you put it on, wait a day in game and try again.
 
   </details>
 
-- **Discerning the Transmundane:** Its independent start is delayed until **level 20**. Find Septimus Signus at his outpost north of the College, or follow the main quest there.
+- **Discerning the Transmundane:** Find Septimus Signus at his outpost north of the College, or follow the main quest there. The first half has no level gate. After you hand him the lexicon he says he will contact you, and that does not happen until **level 20**. In the Tower of Mzark, a [display beside the buttons](https://www.nexusmods.com/skyrimspecialedition/mods/130200) shows what each button does. The puzzle itself is unchanged.
 
   <details>
   <summary><strong>Spoilers: Discerning the Transmundane later objective</strong></summary>
@@ -697,17 +1071,17 @@ The entries below explain the added choices for several of these quests.
 
 #### City and wilderness quests
 
-- **Markarth — The Forsworn Conspiracy:** Enter the city and watch the market: [Weylin starts farther from his victim](https://www.nexusmods.com/skyrimspecialedition/mods/108015), giving you a better chance to stop the attack. Investigate after Eltrys contacts you.
+- **The Forsworn Conspiracy (Markarth):** Enter the city and watch the market. [Weylin starts farther from his victim](https://www.nexusmods.com/skyrimspecialedition/mods/108015), so you have a better chance to stop the attack. Investigate after Eltrys contacts you.
 
   <details>
   <summary><strong>Spoilers: The Forsworn Conspiracy story turns and consequences</strong></summary>
 
-  The [expanded conspiracy](https://www.nexusmods.com/skyrimspecialedition/mods/161913) offers ways to protect Eltrys, avoid the framed prison sentence, and make different choices about Madanach. **Killing Thongvor can block the Stormcloaks questline**, so consider that choice before committing.
+  The [expanded conspiracy](https://www.nexusmods.com/skyrimspecialedition/mods/161913) offers ways to protect Eltrys, avoid the framed prison sentence, and make different choices about Madanach. **Killing Thongvor ends the Stormcloak questline for you.** You cannot join them or carry on with them afterward, so think about that before you do it.
 
   </details>
 
-- **Markarth — The Heart of Dibella:** The familiar route begins by intruding into the Temple of Dibella. Alternatively, [become Thane of the Reach and sleep](https://www.nexusmods.com/skyrimspecialedition/mods/94863); a courier's invitation then provides a respectful way in.
-- **Riften — Caught Red Handed:** Speak with Svana at Haelga's Bunkhouse.
+- **The Heart of Dibella (Markarth):** The familiar route begins by intruding into the Temple of Dibella. The other way is to [become Thane of the Reach and sleep](https://www.nexusmods.com/skyrimspecialedition/mods/94863). A courier then brings a letter from Mother Hamal that invites you in. Helping at least five people in the Reach also gets you the letter, without the title.
+- **Caught Red Handed (Riften):** Speak with Svana at Haelga's Bunkhouse.
 
   <details>
   <summary><strong>Spoilers: Caught Red Handed choices</strong></summary>
@@ -716,16 +1090,16 @@ The entries below explain the added choices for several of these quests.
 
   </details>
 
-- **The Rift — Infiltration:** Find Stalleo outside Treva's Watch and hear his plan to retake the fort.
+- **Infiltration (The Rift):** Find Stalleo outside Treva's Watch and hear his plan to retake the fort.
 
   <details>
   <summary><strong>Spoilers: Infiltration choices</strong></summary>
 
-  [Talk to the people involved](https://www.nexusmods.com/skyrimspecialedition/mods/114054) before deciding how to deal with its occupants; the original single route is no longer your only option.
+  [Talk to the people involved](https://www.nexusmods.com/skyrimspecialedition/mods/114054) before you decide how to deal with the people holding the fort. The original route is no longer your only option.
 
   </details>
 
-- **The Rift — Nilheim:** Telrav asks for help on the road below Nilheim.
+- **Nilheim (The Rift):** Telrav asks for help on the road below Nilheim.
 
   <details>
   <summary><strong>Spoilers: Nilheim reveal and choices</strong></summary>
@@ -734,154 +1108,167 @@ The entries below explain the added choices for several of these quests.
 
   </details>
 
-- **Windhelm — The White Phial:** Ask Nurelion at his alchemy shop about the legendary phial.
+- **The White Phial (Windhelm):** Ask Nurelion at his alchemy shop about the legendary phial.
 
   <details>
   <summary><strong>Spoilers: The White Phial follow-up</strong></summary>
 
-  After the initial expedition, [his illness is depicted through new dialogue and behavior](https://www.nexusmods.com/skyrimspecialedition/mods/152547); the quest's usual follow-up still applies.
+  After the first expedition, [his illness is shown through new dialogue and behavior](https://www.nexusmods.com/skyrimspecialedition/mods/152547). The quest's usual follow-up still applies.
 
   </details>
 
-- **Solitude — Sybille Stentor:** Talk with Melaran or Odar in the Blue Palace to begin [an unmarked investigation](https://www.nexusmods.com/skyrimspecialedition/mods/109265) into Sybille's secret.
+- **Sybille Stentor (Solitude):** Talk with Melaran or Odar in the Blue Palace to begin [an unmarked investigation](https://www.nexusmods.com/skyrimspecialedition/mods/109265) into Sybille's secret.
 
   <details>
   <summary><strong>Spoilers: Sybille Stentor investigation decision</strong></summary>
 
-  Decide whether to expose her after gathering evidence.
+  Gather evidence first. Then you can confront Sybille yourself or take it to Falk Firebeard.
 
   </details>
 
-- **Riften — Face Sculptor:** Find Galathil in the Ragged Flagon after gaining access through the Ratway. Besides ordinary appearance changes, [she can make you unrecognizable](https://www.nexusmods.com/skyrimspecialedition/mods/110116), which can clear existing bounties for an additional fee.
-- **Solitude — Lights Out!:** Speak with **Jaree-Ra near the docks** about his plan for the Icerunner.
+- **Face Sculptor (Riften):** Find Galathil in the Ragged Flagon after you get in through the Ratway. Besides ordinary appearance changes, [she can make you unrecognizable](https://www.nexusmods.com/skyrimspecialedition/mods/110116), which clears your bounties for an extra fee.
+- **Lights Out! (Solitude):** Speak with **Jaree-Ra near the docks** about his plan for the Icerunner.
 
   <details>
   <summary><strong>Spoilers: Lights Out! choices and evidence locations</strong></summary>
 
-  You can [investigate and save the ship](https://www.nexusmods.com/skyrimspecialedition/mods/34681) instead of causing the wreck. For an alternative route, look for evidence in **Broken Oar Grotto** and bring it to **Captain Aldis**, or confront Jaree-Ra. **Ahtar**, Solitude's headsman, can point you toward the grotto.
+  You can [investigate and save the ship](https://www.nexusmods.com/skyrimspecialedition/mods/34681) instead of causing the wreck. You can report Jaree-Ra to **Captain Aldis**, but Aldis will not act without evidence. Look for it in **Broken Oar Grotto** and bring it to him, or confront Jaree-Ra. **Ahtar**, Solitude's headsman, has a bandit job that may send you there. It can also name another camp, so go to the grotto yourself if it does.
 
   </details>
 
-- **Solstheim — A New Debt:** After **Mogrul** confronts you in Raven Rock, you have [more ways to deal with his demand](https://www.nexusmods.com/skyrimspecialedition/mods/148427) than paying or fighting.
+- **A New Debt (Solstheim):** After **Mogrul** confronts you in Raven Rock, you have [more ways to deal with his demand](https://www.nexusmods.com/skyrimspecialedition/mods/148427) than paying or fighting.
 
   <details>
   <summary><strong>Spoilers: A New Debt solutions</strong></summary>
 
-  Evidence from his thugs can persuade **Adril Arano** to arrest him after *Served Cold*; strong Illusion, Speech, or **Bend Will** can open other solutions.
+  The note on the thugs he sends after you is evidence. Keep it. It persuades **Adril Arano** to arrest him once you have finished *Served Cold*. Illusion 100, a very hard Persuade, or **Bend Will** after *The Gardener of Men* open other ways out.
 
   </details>
 
-- **Ivarstead — Philter of the Phantom:** Optional exploration interaction; location and use below.
+- **Philter of the Phantom (Ivarstead):** Optional exploration interaction. Location and use are below.
 
   <details>
   <summary><strong>Spoilers: Philter of the Phantom location and interaction</strong></summary>
 
-  Explore Shroud Hearth Barrow for the potion, then [use it to play a ghostly prank](https://www.nexusmods.com/skyrimspecialedition/mods/32256) around the village. This is a small extra interaction rather than a major tracked quest.
+  Explore Shroud Hearth Barrow for the potion, then [use it to play a ghostly prank](https://www.nexusmods.com/skyrimspecialedition/mods/32256) around the village. This is a small extra, not a tracked quest.
+
+  </details>
+
+- **In My Time of Need (Whiterun):** The quest itself plays as usual once it unlocks.
+
+  <details>
+  <summary><strong>Spoilers: In My Time of Need added evidence</strong></summary>
+
+  Kematu now carries a **Bounty Letter**. Read it if you want to know who was telling the truth.
 
   </details>
 
 #### Exploration details
 
-**Explore cleared places again later.** With [Skyrim Realistic Conquering](https://www.nexusmods.com/skyrimspecialedition/mods/26396), guards or other friendly occupants can move into certain cleared forts and dungeons instead of leaving them permanently empty or hostile. Authoria uses the **10-day delay** version, so the change is not immediate and does not apply to every location.
+**Explore cleared places again later.** With [Skyrim Realistic Conquering](https://www.nexusmods.com/skyrimspecialedition/mods/26396), guards or other friendly occupants can move into certain cleared forts and dungeons, so they do not stay empty or hostile forever. We use the **10-day delay** version. The change is not immediate, and it does not apply to every location.
 
-**Look for keys before spending lockpicks.** [Locked Chests Have Keys](https://www.nexusmods.com/skyrimspecialedition/mods/74565) places a hidden key for the majority of locked chests in the game. Search the room and nearby people or containers when a lock exceeds your current expertise. Lockpicking remains another way in.
+**Look for keys before spending lockpicks.** [Locked Chests Have Keys](https://www.nexusmods.com/skyrimspecialedition/mods/74565) places a hidden key for the majority of locked chests in the game. When a lock is beyond your skill, search the room and the people and containers nearby. You can still pick the lock.
 
-**Dispose of items at the Aetherium Forge carefully.** [Aetherium Forge Destroys Items](https://www.nexusmods.com/skyrimspecialedition/mods/114021) lets you throw unwanted items into the forge's lava to destroy them. Treat that disposal as permanent; check that the item is truly expendable before dropping it.
+**Knock on locked house doors.** Activate a locked home and you get three choices: **Knock**, **Leave**, or **Unlock**. If someone is home they answer, and you can try to talk your way in. The base chance is 20 percent, and a higher Speech skill improves it. If they refuse, wait 24 hours before you try that house again. Friends always let you in.
+
+**Sneak to steal.** You can only take owned items, or open owned containers, while you are sneaking. Standing up, you cannot select them at all, so you will not steal by accident.
+
+**Dispose of items at the Aetherium Forge carefully.** [Aetherium Forge Destroys Items](https://www.nexusmods.com/skyrimspecialedition/mods/114021) lets you throw unwanted items into the forge's lava to destroy them. **This is permanent.** Make sure you really do not need the item before you drop it. Destroying a **Daedric artifact** is a fight. Its Prince speaks to you and sends a group of creatures at you on the spot. Win and you get 2 or 3 perk points, depending on the Prince. A **Black Book** can go in too once you have finished *At the Summit of Apocrypha*. You get 1 perk point and lose the power that book gave you. Dropping Meridia's Beacon, Pelagius' Hip Bone or Shagrol's Warhammer in the lava fails that quest.
 
 #### Additional questlines and worldspaces
 
-The groups below suggest **when to try** each adventure, not a promise that every enemy scales to your level. Authoria rebalances their combat and rewards for Requiem, so retreat and return later if an encounter overwhelms you. A stated level or completed quest is a **start requirement** only where the entry says so. These stories can also send you into separate worldspaces; prepare supplies and make a suitable save before a long trip.
+We sorted these by when we think you should try them. That is advice, and it does not mean the enemies scale to your level. We rebalanced the combat and rewards for Requiem, so if a fight is too much, leave and come back later. A level or a finished quest is only a start requirement where the entry says so. Some of these take you to a separate worldspace for a long time. Pack supplies and make a save before you go.
 
 ##### Explore as you travel
 
-- **[Beyond Skyrim: Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917):** Cross the **Pale Pass** border south of Skyrim to explore County Bruma in Cyrodiil. This is a broad region of settlements, local quests, Ayleid ruins, and wilderness rather than one linear quest. You can visit without waiting for a courier; judge individual fights by what you encounter.
-- **[Unmarked Locations Pack — All In One](https://www.nexusmods.com/skyrimspecialedition/mods/113660):** Adds more than 150 small places and discoveries across Skyrim, Solstheim, Blackreach, Sovngarde, the Soul Cairn, the Forgotten Vale, and Apocrypha. These are discoveries made by wandering, not a questline to activate or clear in order.
+- **[Beyond Skyrim: Bruma](https://www.nexusmods.com/skyrimspecialedition/mods/10917):** Cross the Pale Pass border south of Skyrim to reach County Bruma in Cyrodiil. It is a whole region with settlements, local quests, Ayleid ruins, and wilderness, and there is no single questline to follow. You do not need a courier or a level to go. Judge each fight by what you meet.
+- **[Unmarked Locations Pack - All In One](https://www.nexusmods.com/skyrimspecialedition/mods/113660):** Adds more than 150 small places to find across Skyrim, Solstheim, Blackreach, Sovngarde, the Soul Cairn, the Forgotten Vale, and Apocrypha. We also run its Bruma add-on. You find these by wandering. There is nothing to activate and no order to clear them in.
 
 ##### Midgame journeys and contained adventures
 
-- **[Sirenroot — Deluge of Deceit](https://www.nexusmods.com/skyrimspecialedition/mods/70917):** Speak to **Frissa Black-Briar at Elgrim's Elixirs in Riften** and join the diving team near Merryfair Farm. This is a choice-driven, puzzle-heavy expedition through submerged Ayleid ruins; allow time to finish a long dungeon rather than treating it as a quick gathering job.
-- **[Siege at Icemoth](https://www.nexusmods.com/skyrimspecialedition/mods/109541):** Go west from Northwatch Keep to the **Old Wooden Jetty** on Skyrim's far northwest shore. Read the waterlogged journal on the dead mercenary there to begin the quest and make the boat usable. The trip leads to hostile northern isles and a fort under siege.
-- **[Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565):** At **level 15** and after *The Way of the Voice*, change location to start the dragon hunt. **Theodyn Bienne** and **Lurius Liore** move to the **Bannered Mare in Whiterun**; Theodyn can also approach you on a later visit to a town or city. The voyage leads to an island with more to explore after its main story.
-- **[Moonpath to Elsweyr](https://www.nexusmods.com/skyrimspecialedition/mods/4341):** After *The Way of the Voice*, find the **Khajiit caravan at Greenwood in Bruma** to begin the journey south. Authoria uses this Bruma-connected start, so do not look for the caravan outside Falkreath. Expect a sequence of distinct Elsweyr environments and Khajiiti stories.
-- **[The Gray Cowl of Nocturnal — 10th Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/141327):** A theft or pickpocket can trigger the call of the Cowl from **level 15** in Authoria. This is built around thief skills and a journey to the Alik'r Desert; the author recommends **level 30–35** for a comfortable run, especially for its tougher side bosses.
-- **[Quest — Baba Yaga and the Labyrinth](https://www.nexusmods.com/skyrimspecialedition/mods/84492):** Ask the **Bee and Barb's innkeeper in Riften** about the walking hut, then find it east of Lake Geir. This is a compact, strange maze and witch story with exploration and puzzles. Bring a modest party into its cramped interiors.
-- **[The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911):** Buy the **Snow Elf Mirror (Labyrinthian Passages)** from **Belethor in Whiterun** and inspect its back. Learn at least one word each of **Slow Time** and **Fire Breath** before starting; both shouts are needed for progress.
+- **[Sirenroot - Deluge of Deceit](https://www.nexusmods.com/skyrimspecialedition/mods/70917):** Speak to Frissa Black-Briar at Elgrim's Elixirs in Riften, then join the diving team north of the Riften docks, by Merryfair Farm. This is a long dungeon through flooded Ayleid ruins, with choices and a lot of puzzles. Set time aside for it.
+- **[Siege at Icemoth](https://www.nexusmods.com/skyrimspecialedition/mods/109541):** Go west from Northwatch Keep to the Old Wooden Jetty on Skyrim's far northwest shore. Read the Waterlogged Journal on the dead mercenary there. That starts the quest and lets you use the boat. The trip takes you to hostile northern isles and a fort under siege. There is also a courier lead: from level 15, if you returned the Golden Claw to Lucan Valerius in Riverwood, a courier can bring you his letter and a copy of *The Caches of Skorjan Iron-Beard*. Read the book. It sends you to an old wooden jetty in the far north-west of Haafingar.
+- **[Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565):** You need to be level 15 and to have finished *The Way of the Voice*. After that, Theodyn Bienne and Lurius Liore move to the Bannered Mare in Whiterun. Theodyn can also walk up to you the next time you visit a town or city. The voyage takes you to an island, and there is more to explore on it after the main story.
+- **[Moonpath to Elsweyr](https://www.nexusmods.com/skyrimspecialedition/mods/4341):** After *The Way of the Voice*, find the Khajiit caravan at Greenwood in Bruma to start the journey south. We use the Bruma start, so **do not look for the caravan outside Falkreath**. You travel through several different parts of Elsweyr and meet the Khajiit who live there.
+- **[The Gray Cowl of Nocturnal - 10th Anniversary Edition](https://www.nexusmods.com/skyrimspecialedition/mods/141327):** Go to the House of the Thief, a small house on the river between Riften and Ivarstead, east of Treva's Watch. Touch the Gray Fox bust inside to start the quest. Stealing does not start it in our list. This one is built for thieves and takes you to the Alik'r Desert. The author recommends level 30–35 for a comfortable run, mostly because of the tougher side bosses.
+- **[Quest - Baba Yaga and the Labyrinth](https://www.nexusmods.com/skyrimspecialedition/mods/84492):** Ask the innkeeper at the Bee and Barb in Riften for rumours. You get a notice from the Jarl about a walking hut east of Lake Geir. Go and find it. It is a short, strange story with a witch, a maze, and some puzzles. The interiors are cramped, so keep your party small.
+- **[The Frozen Heart](https://www.nexusmods.com/skyrimspecialedition/mods/159911):** **Learn at least one word each of Slow Time and Fire Breath first.** Belethor in Whiterun does not stock the mirror until you know both. Then buy the Snow Elf Mirror (Labyrinthine Passages) from him and look at the back of it. You need both shouts to get through.
 
 ##### Late-game challenges and long stories
 
-- **[Gravewind](https://www.nexusmods.com/skyrimspecialedition/mods/129582):** Enter the abandoned homestead **northwest of Roadside Ruins in Falkreath**. Its horror-themed journey traps you once it begins, so prepare before entering; the author recommends roughly **level 25 or higher**, and Authoria's Requiem balance may demand more. Followers can struggle to navigate it.
-- **[The Rot Below](https://www.nexusmods.com/skyrimspecialedition/mods/169298):** At **level 30**, find **Elroy's Journal 1** in a court wizard's room and read it to begin.
+- **[Gravewind](https://www.nexusmods.com/skyrimspecialedition/mods/129582):** Enter the abandoned homestead northwest of Roadside Ruins in Falkreath. **You cannot leave once it begins, so prepare before you go in.** It is a horror story. The author recommends about level 25 or higher, and with our Requiem balance you may want more. Followers have trouble finding their way through it.
+- **[The Rot Below](https://www.nexusmods.com/skyrimspecialedition/mods/169298):** From level 30, a copy of Elroy's Journal 1 appears in every court wizard's room. Find one and read it. The journal is not there before level 30.
 
   <details>
   <summary><strong>Spoilers: The Rot Below setting and enemies</strong></summary>
 
-  This plague-ridden underground city culminates in demanding lich fights; level 30 opens the quest rather than guaranteeing readiness.
+  It is a plague-ridden underground city that ends in hard lich fights. Level 30 opens the quest. It does not mean you are ready for it.
 
   </details>
 
-- **[The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168):** Finish the College of Winterhold side story *Arniel's Endeavor* and the main quest *The Way of the Voice*. This is best treated as a later College adventure.
+- **[The Tools of Kagrenac](https://www.nexusmods.com/skyrimspecialedition/mods/14168):** Finish the College of Winterhold side story *Arniel's Endeavor* and the main quest *The Way of the Voice*. Treat it as a later College adventure.
 
   <details>
   <summary><strong>Spoilers: The Tools of Kagrenac reward and precise trigger</strong></summary>
 
-  *Arniel's Endeavor* provides **Keening**. Keep it in your inventory; a courier's letter arrives a couple of days later and starts the hunt for the other legendary tools through large dungeons.
+  *Arniel's Endeavor* gives you Keening. Keep it in your inventory. A courier brings a letter a couple of days later, and that starts the hunt for the other tools through some large dungeons.
 
   </details>
 
 ##### Short stories by Nimwraith
 
-These are mostly encounters and conversations rather than new provinces. Their placement here does **not** imply a common level gate; take them as you find them, and save the combat-heavy ones for a capable character.
+These are mostly encounters and conversations, with no new provinces. They do not share a level gate. Take them as you find them, and save the ones with real fighting for a character who can handle it.
 
 | Quest | First lead |
 | --- | --- |
-| [Whispers of the Depths](https://www.nexusmods.com/skyrimspecialedition/mods/127087) | Meet retired Argonian sailor **Slays-Many-Beasts at Solitude's docks**. |
-| [A Friend in Mead](https://www.nexusmods.com/skyrimspecialedition/mods/150999) | Speak to **Walks-Distant-Sands at Dead Man's Drink in Falkreath**. |
-| [War's Folly](https://www.nexusmods.com/skyrimspecialedition/mods/165699) | **Join either Civil War faction**, then meet preacher **Sandor in Solitude**. |
-| [Above All Else](https://www.nexusmods.com/skyrimspecialedition/mods/152267) | Find **Dar'balag**, a vampiric Khajiit, at the first location shown on the mod page's map image. |
-| [Once We Were Here](https://www.nexusmods.com/skyrimspecialedition/mods/149820) | Speak to Snow Elf scholar **Sillas at the Altar of Xrib**. |
-| [Before the End](https://www.nexusmods.com/skyrimspecialedition/mods/142238) | Speak with prisoner **Aradell in Solitude's dungeon**. |
-| [Bark and Bite](https://www.nexusmods.com/skyrimspecialedition/mods/135087) | Investigate the **Wabbajack totem outside Shor's Stone** or find the talking tree. |
-| [Depths of the Soul](https://www.nexusmods.com/skyrimspecialedition/mods/118261) | Meet travelling dungeon merchant **Pike at Silverdrift Lair**. |
-| [The Hunt for the Spectre](https://www.nexusmods.com/skyrimspecialedition/mods/105044) | Look for **notices in smaller settlements**, then approach hunter **Ren** at his first location shown on the mod page. |
-| [Calling the Watchmaker](https://www.nexusmods.com/skyrimspecialedition/mods/96711) | Seek scholar **Dreynos at his cabin**; the mod page shows its location. |
-| [It Came from Akavir](https://www.nexusmods.com/skyrimspecialedition/mods/155449) | Speak to researcher **Amelia at her coastal camp** (shown in the mod page's gallery). |
+| [Whispers of the Depths](https://www.nexusmods.com/skyrimspecialedition/mods/127087) | Meet the retired Argonian sailor Slays-Many-Beasts at Solitude's docks. |
+| [A Friend in Mead](https://www.nexusmods.com/skyrimspecialedition/mods/150999) | Speak to Walks-Distant-Sands at Dead Man's Drink in Falkreath. |
+| [War's Folly](https://www.nexusmods.com/skyrimspecialedition/mods/165699) | Join either Civil War faction, then meet the preacher Sandor in Solitude. |
+| [Above All Else](https://www.nexusmods.com/skyrimspecialedition/mods/152267) | Find Dar'balag, a vampiric Khajiit, at the first location shown on the mod page's map image. |
+| [Once We Were Here](https://www.nexusmods.com/skyrimspecialedition/mods/149820) | Speak to the Snow Elf scholar Sillas at the Altar of Xrib. |
+| [Before the End](https://www.nexusmods.com/skyrimspecialedition/mods/142238) | Speak with the prisoner Aradell in Solitude's dungeon. |
+| [Bark and Bite](https://www.nexusmods.com/skyrimspecialedition/mods/135087) | Look at the Wabbajack totem outside Shor's Stone, or find the talking tree. |
+| [Depths of the Soul](https://www.nexusmods.com/skyrimspecialedition/mods/118261) | Meet the travelling dungeon merchant Pike at Silverdrift Lair. |
+| [The Hunt for the Spectre](https://www.nexusmods.com/skyrimspecialedition/mods/105044) | Look for notices in smaller settlements, then go to the hunter Ren at his first location shown on the mod page. |
+| [Calling the Watchmaker](https://www.nexusmods.com/skyrimspecialedition/mods/96711) | Find the scholar Dreynos at his cabin. The mod page shows where it is. |
+| [It Came from Akavir](https://www.nexusmods.com/skyrimspecialedition/mods/155449) | Speak to the researcher Amelia at her coastal camp, shown in the mod page's gallery. |
 
 <details>
 <summary><strong>Spoilers: short-story themes and later encounters</strong></summary>
 
-**Before the End** — Aradell's short story concerns his regrets before execution.
+**Before the End:** Aradell talks about his regrets before his execution.
 
-**Whispers of the Depths** — Return for later encounters to hear his sea-creature stories; after a farewell, several in-game hours may need to pass.
+**Whispers of the Depths:** Go back to him later for more stories about sea creatures. After he says goodbye, you may need to let several in-game hours pass.
 
-**A Friend in Mead** — The travelling Argonian courier trades stories with you at inns across Skyrim.
+**A Friend in Mead:** The travelling Argonian courier trades stories with you at inns across Skyrim.
 
-**War's Folly** — His sermons and conversation reflect on the war; he appears after the faction-joining step.
+**War's Folly:** His sermons and talk are about the war. He appears after you join a side.
 
-**Above All Else** — His encounters unfold into a darker story about the ancient dead and his ambitions.
+**Above All Else:** His encounters turn into a darker story about the ancient dead and what he wants from them.
 
-**Once We Were Here** — Later meetings at historic places explore the Falmer's past.
+**Once We Were Here:** You meet him again at historic places and learn about the Falmer's past.
 
-**Bark and Bite** — This Witcher-inspired moral choice has two very different outcomes.
+**Bark and Bite:** A Witcher-inspired moral choice with two very different outcomes.
 
-**Depths of the Soul** — Buy supplies and speak with him across later encounters to uncover his history; a few in-game hours can pass between meetings.
+**Depths of the Soul:** Buy supplies from him and talk to him over several encounters to learn his history. A few in-game hours can pass between meetings.
 
-**The Hunt for the Spectre** — His search for a necromantic killer continues across several encounters and has multiple endings.
+**The Hunt for the Spectre:** His hunt for a necromantic killer runs over several encounters and has more than one ending.
 
-**Calling the Watchmaker** — This short, largely conversational story explores creation myths and Sithis without normal quest markers.
+**Calling the Watchmaker:** A short story, mostly conversation, about creation myths and Sithis. It has no normal quest markers.
 
-**It Came from Akavir** — The short story concerns a Kamal washed ashore and includes combat; the author recommends **level 15 or higher** before trying it.
+**It Came from Akavir:** A Kamal has washed ashore, and there is fighting. The author recommends level 15 or higher.
 
 </details>
 
-For a broader inventory, visit the [Authoria load order](https://authoria-modding.github.io/Authoria-Requiem-Reforged/load-order.html) or browse the **Quests and Newlands** category in MO2.
+For the full list, open the [Authoria load order](https://authoria-modding.github.io/Authoria-Requiem-Reforged/load-order.html) or look through the **Quests and Newlands** separators in MO2.
 
 #### The VICN sequence
 
-The four VICN stories form Authoria's late-game arc. **DAc0da → Vigilant → Glenmoril → Unslaad** is a useful story order. These are large, sometimes unsettling adventures with long stretches away from ordinary Skyrim; reaching a start level does not mean your character is ready for every fight.
+The four VICN stories are our late-game arc. Play them in this order: **DAc0da → Vigilant → Glenmoril → Unslaad**. They are large and sometimes unsettling, and they keep you away from ordinary Skyrim for long stretches. Reaching the start level does not mean your character is ready for every fight in them.
 
-- **[DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405):** At **level 30 or higher**, the next location change triggers its opening. Follow the new lead in **Solitude**, including **Lokir** and the lighthouse.
+- **[DAc0da](https://www.nexusmods.com/skyrimspecialedition/mods/134405):** Once you are level 30 or higher, the next time you change location its opening starts. Follow the new lead in Solitude, which involves Lokir and the lighthouse.
 
-- **[Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849):** At **level 30**, finish DAc0da. See the exact prerequisite below. On the next location change, **Altano and Orlando** appear at the **Windpeak Inn in Dawnstar**; speak with Altano to join the Vigil of Stendarr.
+- **[Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849):** Finish DAc0da first. The exact quest is in the spoiler below. DAc0da needs level 30, so you are already past Vigilant's own level check, which is 25 in the list. On your next location change, Altano and Orlando appear at the Windpeak Inn in Dawnstar. Speak with Altano to join the Vigil of Stendarr.
 
   <details>
   <summary><strong>Spoilers: Vigilant prerequisite quest title</strong></summary>
@@ -890,35 +1277,37 @@ The four VICN stories form Authoria's late-game arc. **DAc0da → Vigilant → G
 
   </details>
 
-- **[Glenmoril](https://www.nexusmods.com/skyrimspecialedition/mods/32998):** At **level 40 or higher**, the next location change triggers its opening quest. Its first objective is to speak to **Brandt in Lalanoah's House**.
+- **[Glenmoril](https://www.nexusmods.com/skyrimspecialedition/mods/32998):** Once you are level 40 or higher, the next time you change location its opening quest starts. Your first objective is to speak to Brandt in Lalanoah's House.
 
-- **[Unslaad](https://www.nexusmods.com/skyrimspecialedition/mods/11789):** When you **level up to 40 or higher**, the doll appears on a ledge **behind the High Hrothgar courtyard gates**. Activate it to enter the first act of Authoria's current VICN finale.
+- **[Unslaad](https://www.nexusmods.com/skyrimspecialedition/mods/11789):** When you reach level 40 or higher, a doll appears on the ledge behind the High Hrothgar courtyard gates, where you learn Whirlwind Sprint. Activate it to enter the first act. This is the last part of the VICN arc in the list.
 
 ### Legacy of the Dragonborn
 
-[Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/11802) makes the **Dragonborn Gallery in Solitude**, beside the Blue Palace, a home for the relics and accomplishments you collect throughout a playthrough. It also adds museum stories, archaeology, an Explorer's Society you can build, and a safehouse with storage and crafting facilities. Think of the museum as a reason to explore Skyrim and Authoria's other questlines, rather than a quest you must finish before doing anything else.
+[Legacy of the Dragonborn](https://www.nexusmods.com/skyrimspecialedition/mods/11802) adds the Dragonborn Gallery in Solitude, beside the Blue Palace. It is a museum for the relics you collect and the things you achieve over a playthrough. It also adds museum stories, archaeology, an Explorer's Society you can build up, and a safehouse with storage and crafting stations. You do not have to finish it before you do anything else. Use it as a reason to explore Skyrim and the other questlines in the list.
+
+Legacy has three perk trees of its own: **Academia**, **Excavation**, and **Expedition**. They are in the Custom Skills menu, not the normal skills screen. Hold **Tab** and pick it from the five options.
 
 #### Getting started and filling the museum
 
-Visit the gallery and speak to its curator, **Auryen Morellus**. You can join by bringing him **at least three unique items** you have already found or by following his introductory hunt for three items. 
+Go to the gallery and speak to the curator, Auryen Morellus. You join by bringing him at least three unique items you have already found, or by doing his introductory hunt for three items.
 
-As you adventure, return with displayable finds and use the **automatic display sorter in the curator's office** if you do not want to place each item by hand. 
+As you adventure, come back with anything you can display. If you do not want to place each item by hand, use the automatic display sorter in the curator's office.
 
-The safehouse also has a **replica workbench**: for items that support replicas, you can make a museum copy and keep the original for your own use. Museum shipment crates can send finds back from other locations once you set them up in the curator's office.
+The safehouse has a replica workbench. For items that support it, you can make a copy for the museum and keep the original to use. Once you set them up in the curator's office, museum shipment crates let you send finds back from other places.
 
-New displays open more museum events and quests over time. Archaeology gives you another reason to investigate ruins and dig sites, while the Explorer's Society develops into its own questline.
+New displays open more museum events and quests over time. Archaeology gives you another reason to look into ruins and dig sites, and the Explorer's Society becomes its own questline.
 
 <details>
 <summary><strong>Spoilers: Legacy later-story prerequisites</strong></summary>
 
-Some of Legacy's later story depends on Skyrim's main quest and your character becoming Dragonborn. If you chose an [Alternate Perspective](#choosing-a-start-with-alternate-perspective) start that postpones the main quest, you can still begin collecting for the museum and start the main quest when you are ready.
+Some of Legacy's later story needs Skyrim's main quest and your character being Dragonborn. If you picked an [Alternate Perspective](#choosing-a-start-with-alternate-perspective) start that puts off the main quest, you can still start collecting for the museum and begin the main quest when you are ready.
 
 </details>
 
 #### What Authoria changes
 
-- **Artifacts:** Authoria rebalances Legacy artifacts to fit Requiem. Their effects and strength may differ from descriptions written for an unmodified Legacy game; check the item you actually find.
-- **Replicas:** Authoria heavily weakens them. Make them to **fill museum displays**, not as substitute combat gear. Keep the original artifact if you want to use its powers; a replica should not be expected to preserve them.
+- **Artifacts:** We rebalanced Legacy's artifacts for Requiem. What they do and how strong they are can differ from descriptions written for a normal Legacy game. Read the item you actually find.
+- **Replicas:** We made them much weaker. Almost every replica weapon does 1 damage and has no enchantment. **Make replicas to fill museum displays, not to fight with.** If you want an artifact's powers, keep the original. Do not expect a replica to have them.
 
   <details>
   <summary><strong>Spoilers: artifact retention during quests</strong></summary>
@@ -927,12 +1316,12 @@ Some of Legacy's later story depends on Skyrim's main quest and your character b
 
   </details>
 
-- **Display milestones:** Auryen's artifact rewards for reaching display counts are replaced with **gold**. Those artifacts still exist, but Authoria moves them onto particular enemies in the world. You do not need the list below to play normally; it is there if you want to track down a specific reward.
+- **Display milestones:** Auryen used to hand out artifacts when you reached certain display counts. He now pays gold: 500 septims at 50 displays, rising to 3,000 at 500 displays. At 550 displays he still gives you the Sword of Ancient Tongues. The artifacts are still in the game, carried by particular enemies. You do not need the list below to play. It is there if you want to hunt one down.
 
   <details>
   <summary><strong>Former milestone artifacts: carriers and locations (spoilers)</strong></summary>
 
-  Defeat the named carrier to loot the artifact. Some are in difficult areas or other questlines, so their presence here is not an early-game recommendation.
+  Kill the named carrier and loot the artifact. Some of them are in hard areas or inside other questlines, so do not read this as an early-game shopping list.
 
   | Artifact | Carried by | Where to find the carrier |
   | --- | --- | --- |
@@ -944,100 +1333,134 @@ Some of Legacy's later story depends on Skyrim's main quest and your character b
   | Staff of Hasedoki | Ildari Sarothril | Highpoint Tower, Solstheim |
   | Hopesfire | Madura Seran | Damphall Mine, Solstheim |
   | Trueflame | High-Cultist Drathyn | Solstheim, outside the Temple of Miraak's secret exit |
+  | Thornblade | Halldir | Halldir's Cairn |
+  | Eleidon's Ward | Vahlok the Jailor | Vahlok's Tomb, Solstheim |
 
   </details>
 
 ### Modded and custom followers
 
-Authoria includes several companions with their own dialogue and stories, plus dialogue expansions for Skyrim NPCs. The list rebalances followers and includes some follower quest add-ons. You can meet them as you explore; you do not need to recruit everyone at once. Bringing several followers can make fights much easier, so the optional **Weaker Followers** setting under [Post-installation & Official Options](PostInstallationGuide.md#choose-your-included-options) is worth considering for a large party.
+The list has several companions with their own dialogue and stories, and dialogue expansions for Skyrim's own followers. We rebalanced them for Requiem and added a few follower quest add-ons. You meet them as you explore. You do not have to recruit everyone, and you do not have to do it all at once.
 
-- **[Kaidan](https://kaidanmod.com/all-in-one-installer/) — [Pre Thalmor](https://www.nexusmods.com/skyrimspecialedition/mods/166698):** You can first meet him at his old camp on the **northeast shore of Lake Ilinalta**. He is **not** waiting in the Abandoned Prison when you first start a new game. Rumors around Riverwood or Falkreath, or a clue in the Abandoned Prison, can point you there.
+#### Travelling with a party
+
+- **Party size:** [Simple Follower Framework](https://www.nexusmods.com/skyrimspecialedition/mods/174017) lets up to four standard followers travel with you at once. Standard followers are the ones who use the normal follower system, such as housecarls and hirelings. Followers with their own system, such as Inigo, Kaidan, Auri, Lucien, Remiel, Xelzaz, Ashe and Val Serano, are handled by their own mods. You cannot hurt them by accident in combat, and they cannot hurt each other. It does not make them essential.
+- **Quick commands:** Press **B** to open Quick Follower Commands.
+- **Difficulty:** Several followers make fights much easier. If you plan on a big party, look at the optional **Weaker Followers** setting under [Post-installation & Official Options](PostInstallationGuide.md#choose-your-included-options).
+- **Banter:** Some of them talk to each other. We include patches for Inigo with Kaidan, Auri, and Xelzaz, for Auri with Kaidan, and for Serana with Remiel and Ashe.
+
+#### Where to find them
+
+- **[Kaidan](https://kaidanmod.com/all-in-one-installer/) - [Pre Thalmor](https://www.nexusmods.com/skyrimspecialedition/mods/166698):** You first meet him at his old camp on the north shore of Lake Ilinalta, near the east end of the lake and a short walk west of the Guardian Stones. He is named Mysterious Stranger there. **He is not waiting in the Abandoned Prison when you start a new game.** Rumours around Riverwood or Falkreath, or a clue in the Abandoned Prison, can point you to the camp. Innkeepers and Thalmor bounty notices can also put you on his trail through the quest *Transgressions Unknown*.
 
   <details>
   <summary><strong>Spoilers: Kaidan recruitment progression and personal story</strong></summary>
 
-  This early meeting is a prologue: after you speak with him and leave the area, he is eventually captured offscreen. Go to the **Abandoned Prison** to rescue and recruit him, then travel and talk with him to discover his personal story and Immersive Features content. Authoria also includes [Deadlands Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/152623), which expands **Kaidan's Daedric quest** into a larger adventure involving the Deadlands. Follow his personal-story conversations and quest clues after recruiting him; it is part of his story, not a separate place to recruit him.
+  The early meeting is a prologue. After you speak with him and leave the area, he is eventually captured offscreen. Go to the Abandoned Prison to rescue and recruit him. Then travel and talk with him to learn his personal story and see the Immersive Features content. We also include [Deadlands Expanded](https://www.nexusmods.com/skyrimspecialedition/mods/152623), which turns Kaidan's Daedric quest into a larger adventure in the Deadlands. You reach it by following his personal-story conversations and quest clues after you recruit him. It is part of his story, and you cannot recruit him there.
 
   </details>
 
-- **[Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461):** Find him in **Riften Jail**, in the first cell on the left near Sibbi Black-Briar. Read the letter on the entrance table for context, then speak to him. For his personal mini-quest, ask **“Tell me more about your past”** and keep adventuring together.
+- **[Inigo](https://www.nexusmods.com/skyrimspecialedition/mods/1461):** He is in Riften Jail, in the first cell on the left, near Sibbi Black-Briar. Read the letter on the table at the entrance for context, then speak to him. For his personal mini-quest, ask him "Tell me more about your past" and keep adventuring together.
 
   <details>
   <summary><strong>Spoilers: Inigo personal-quest progression</strong></summary>
 
-  To open his personal mini-quest, ask **“Tell me more about your past”** until he has finished telling it and you know his brother's name; the quest can then begin while you adventure together. His currently released story stops after this introductory quest.
+  Keep asking "Tell me more about your past" until he has finished and you know his brother's name. After that the quest can start while you travel together. The story released so far stops after this introductory quest.
 
   </details>
 
-- **[Auri — Song of the Green](https://www.nexusmods.com/skyrimspecialedition/mods/11278):** Find **Auri's Pod in Falkreath Hold**; it appears on the map.
+- **[Auri - Song of the Green](https://www.nexusmods.com/skyrimspecialedition/mods/11278):** Find Auri's Pod in Falkreath Hold. It is marked on the map.
 
   <details>
   <summary><strong>Spoilers: Auri friendship progression and conversation timing</strong></summary>
 
-  Talk with her about herself and Bosmeri culture as you travel to develop her friendship and complete her short personal quest. More conversations unlock afterward. If a conversation at the camp near Evergreen Grove seems unavailable, try returning between **8 p.m. and midnight**.
+  Talk with her about herself and Bosmeri culture as you travel. That builds her friendship and completes her short personal quest, and more conversations unlock afterward. If a conversation at the camp near Evergreen Grove does not seem to be available, come back between 8 p.m. and midnight.
 
   </details>
 
-- **[Ashe — Crystal Heart](https://www.martimiusmods.com/ashe):** Find the white-haired mercenary in **the Winking Skeever, Solitude**, and bring **200 septims** to recruit her. Get to know her through new dialogue topics and follow the journal prompts.
+- **[Ashe - Crystal Heart](https://www.martimiusmods.com/ashe):** She is the white-haired mercenary in the Winking Skeever in Solitude. Bring 200 septims to hire her. Get to know her through her new dialogue topics and follow the journal prompts.
 
   <details>
   <summary><strong>Spoilers: Ashe story progression and troubleshooting</strong></summary>
 
-  Early scenes sometimes require sleeping in a bed or allowing about a day to pass. Her longer, choice-driven story begins once she invites you to her home; the [hints-first quest guide](https://www.martimiusmods.com/ashe/walkthrough) can help if you lose the thread.
+  Some early scenes need you to sleep in a bed or let about a day pass. Her longer story, where your choices matter, begins once she invites you to her home. If you lose the thread, use the [hints-first quest guide](https://www.martimiusmods.com/ashe/walkthrough).
 
   </details>
 
-- **[Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893):** Meet him at the **Southern Morrowind Gate**, east of Dayspring Canyon and northeast of Stendarr's Beacon. A note in Riften's Bee and Barb can mark his location. His first quest, **A Lawman's Ambition**, begins when you recruit him.
+- **[Xelzaz](https://www.nexusmods.com/skyrimspecialedition/mods/62893):** Meet him at the Southern Morrowind Gate, east of Dayspring Canyon and northeast of Stendarr's Beacon. A note in Riften's Bee and Barb can mark the spot for you. His first quest, *A Lawman's Ambition*, starts when you recruit him.
 
   <details>
   <summary><strong>Spoilers: Xelzaz quest progression</strong></summary>
 
-  His first quest asks you to bring him to the Hammerfell Gate. Your relationship and choices at the gate affect what happens next; further quests open through travel, conversation, and particular locations.
+  His first quest asks you to bring him to the Hammerfell Gate. Your relationship with him and your choices at the gate decide what happens next. More quests open through travel, conversation, and particular places.
 
   </details>
 
-- **[Lucien Flavius](https://www.nexusmods.com/skyrimspecialedition/mods/20035):** Find him in **Dead Man's Drink, Falkreath**. He begins as an inexperienced scholar and learns as you travel together. For his personal quests, build your friendship and ask whether there is somewhere he would like to see.
+- **[Lucien Flavius](https://www.nexusmods.com/skyrimspecialedition/mods/20035):** He is in Dead Man's Drink in Falkreath. He starts as an inexperienced scholar and learns as you travel together. For his personal quests, build your friendship and ask whether there is somewhere he would like to see.
 
   <details>
   <summary><strong>Spoilers: Lucien personal-quest progression</strong></summary>
 
-  The first quest starts when he is ready; the second begins after the first is complete and you have recruited him again for several in-game days.
+  The first quest starts when he is ready. The second starts after the first is finished and he has been travelling with you again for several in-game days.
 
   </details>
 
-- **[Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874):** Find her in **the Silver-Blood Inn, Markarth**. Offer to help her enter **Nchuand-Zel** beneath the city.
+- **[Remiel](https://www.nexusmods.com/skyrimspecialedition/mods/51874):** She is in the Silver-Blood Inn in Markarth. Offer to help her get into Nchuand-Zel beneath the city.
 
   <details>
   <summary><strong>Spoilers: Remiel introductory rewards and later progression</strong></summary>
 
-  Her introductory quest follows the vanilla **Lost Expedition** quest; completing it unlocks her fuller follower dialogue and her Dwemer spider, Scrap. Keep exploring Dwemer ruins with her for further developments.
+  Her introductory quest follows the vanilla *Lost Expedition* quest. Finishing it unlocks her full follower dialogue and her Dwemer spider, Scrap. Keep exploring Dwemer ruins with her to see more.
 
   </details>
 
-- **[Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669):** Start his pirate story by reading the **message in a bottle on a crate outside White River Watch**, east of Whiterun.
+- **[Val Serano](https://www.nexusmods.com/skyrimspecialedition/mods/103669):** Start his pirate story by reading the message in a bottle on a crate outside White River Watch, east of Whiterun.
 
   <details>
   <summary><strong>Spoilers: Val Serano recruitment and personal-story progression</strong></summary>
 
-  Val is not waiting there to be recruited: follow *Between the Daedra and the Deep Blue Sea* to find him, then continue *He Runs a Tight Shipwreck* to gain his services. Travel and talk with him to advance his longer personal story; friendship and romance are separate choices. If you have begun **Legacy of the Dragonborn**, Auryen can also point you toward this overdue relic hunter. The author's [story walkthrough](https://www.nexusmods.com/skyrimspecialedition/articles/5975) is available if you lose the trail.
+  Val is not standing there waiting for you. Follow *Between the Daedra and the Deep Blue Sea* to find him, then continue with *He Runs a Tight Shipwreck* to get him as a follower. Travel and talk with him to move his longer personal story along. Friendship and romance are separate choices. If you have started Legacy of the Dragonborn, Auryen can also point you toward this overdue relic hunter. The author's [story walkthrough](https://www.nexusmods.com/skyrimspecialedition/articles/5975) is there if you lose the trail.
 
   </details>
 
-- **[Serana — Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161):** Meet her through **Dawnguard's Awakening quest in Dimhollow Crypt**.
+- **[Serana - Serana Dialogue Add-On](https://www.nexusmods.com/skyrimspecialedition/mods/32161):** You meet her in Dimhollow Crypt during Dawnguard's *Awakening* quest. She keeps her hood on. Since 2.9.10 it matches her outfit and shows her hair.
 
   <details>
   <summary><strong>Spoilers: Serana recruitment progression and shared story prerequisites</strong></summary>
 
-  Follow the early Dawnguard quests to return her home and later recruit her again. Her expanded conversations and optional relationship unfold as you travel and advance Dawnguard, so check in with her between major quest steps. The separate [Ashe & Serana banter patch](https://www.nexusmods.com/skyrimspecialedition/mods/167123) adds conversations that respond to both companions' stories; for the intended introduction, finish Ashe's **A Borrowed Soul** chapter and Serana's early Dawnguard recruitment before expecting their shared story beats.
+  Follow the early Dawnguard quests to take her home, and recruit her again later. Her expanded conversations and optional relationship develop as you travel and move Dawnguard forward, so check in with her between major quest steps. The separate [Ashe & Serana banter patch](https://www.nexusmods.com/skyrimspecialedition/mods/167123) adds conversations that react to both companions' stories. For the introduction to play as intended, finish Ashe's *A Borrowed Soul* chapter and Serana's early Dawnguard recruitment before you expect their shared scenes.
 
   </details>
 
-**Dialogue expansions and newly recruitable NPCs.** Authoria includes [anbeegod's Follower Dialogue Expansions](https://www.nexusmods.com/skyrimspecialedition/users/32344400?tab=user+files) for many existing followers and several NPCs who become recruitable after a quest.
+**Dialogue expansions and newly recruitable NPCs.** We include [anbeegod's Follower Dialogue Expansions](https://www.nexusmods.com/skyrimspecialedition/users/32344400?tab=user+files) for many of Skyrim's own followers, and for a few NPCs who can join you after a quest. These are the ones in the list:
+
+| Follower | Mod page |
+| --- | --- |
+| Aela the Huntress | [Follower Dialogue Expansion - Aela the Huntress](https://www.nexusmods.com/skyrimspecialedition/mods/114801) |
+| Aranea Ienith | [Follower Dialogue Expansion - Aranea Ienith](https://www.nexusmods.com/skyrimspecialedition/mods/141907) |
+| Borgakh the Steel Heart | [Follower Dialogue Expansion - Borgakh the Steel Heart](https://www.nexusmods.com/skyrimspecialedition/mods/133571) |
+| Brelyna Maryon | [Follower Dialogue Expansion - Brelyna Maryon](https://www.nexusmods.com/skyrimspecialedition/mods/113359) |
+| Eola | [Follower Dialogue Expansion - Eola](https://www.nexusmods.com/skyrimspecialedition/mods/157012) |
+| Erik the Slayer | [Follower Dialogue Expansion - Erik the Slayer](https://www.nexusmods.com/skyrimspecialedition/mods/116719) |
+| Faralda | [Follower Dialogue Expansion - Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510) |
+| Illia | [Follower Dialogue Expansion - Illia](https://www.nexusmods.com/skyrimspecialedition/mods/137845) |
+| Jenassa | [Follower Dialogue Expansion - Jenassa](https://www.nexusmods.com/skyrimspecialedition/mods/120255) |
+| Jordis the Sword-Maiden | [Follower Dialogue Expansion - Jordis the Sword-Maiden](https://www.nexusmods.com/skyrimspecialedition/mods/117930) |
+| Lydia | [Follower Dialogue Expansion - Lydia](https://www.nexusmods.com/skyrimspecialedition/mods/119226) |
+| Marcurio | [Follower Dialogue Expansion - Marcurio](https://www.nexusmods.com/skyrimspecialedition/mods/174725) |
+| Mjoll the Lioness | [Follower Dialogue Expansion - Mjoll the Lioness](https://www.nexusmods.com/skyrimspecialedition/mods/116025) |
+| Rayya | [Follower Dialogue Expansion - Rayya](https://www.nexusmods.com/skyrimspecialedition/mods/143288) |
+| Roggi Knot-Beard | [Follower Dialogue Expansion - Roggi Knot-Beard](https://www.nexusmods.com/skyrimspecialedition/mods/134694) |
+| Saadia | [Follower Dialogue Expansion - Saadia](https://www.nexusmods.com/skyrimspecialedition/mods/170684) |
+| Sapphire | [Follower Dialogue Expansion - Sapphire (FDE)](https://www.nexusmods.com/skyrimspecialedition/mods/147428) |
+| Uthgerd the Unbroken | [Follower Dialogue Expansion - Uthgerd the Unbroken](https://www.nexusmods.com/skyrimspecialedition/mods/122487) |
+
+The hireling Belrand also has more to say, through [Extended Hireling Dialogue - Belrand](https://www.nexusmods.com/skyrimspecialedition/mods/184282).
 
 <details>
 <summary><strong>Spoilers: additional NPC recruitment requirements and quest choices</strong></summary>
 
-For example, [Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/147428) in **Riften** can join after the Thieves Guild's *Loud and Clear*; [Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510) at the **College of Winterhold** can join after *Containment* and her research-notes quest; and [Saadia](https://www.nexusmods.com/skyrimspecialedition/mods/170684) at Whiterun's **Bannered Mare** can join if you complete *In My Time of Need* in her favor. The list also expands existing followers such as **Eola**, **Lydia**, and **Aela**, alongside smaller dialogue expansions for other NPCs.
+[Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/147428) in Riften can join after the Thieves Guild quest *Loud and Clear*. [Faralda](https://www.nexusmods.com/skyrimspecialedition/mods/155510) at the College of Winterhold can join after *Containment* and her research-notes quest. [Saadia](https://www.nexusmods.com/skyrimspecialedition/mods/170684) at the Bannered Mare in Whiterun can join if you finish *In My Time of Need* in her favour.
 
 </details>
 
@@ -1047,14 +1470,61 @@ For example, [Sapphire](https://www.nexusmods.com/skyrimspecialedition/mods/1474
 
 #### Automatic outfits
 
-Authoria includes [Skyrim Outfit Equipment System NG](https://www.nexusmods.com/skyrimspecialedition/mods/147011), which can change the player’s or selected NPCs’ outfits automatically. You can assign different clothing or armor for places such as cities, inns, and dungeons, or for conditions such as rain, snow, combat, swimming, and sleeping. **Authoria does not preconfigure any of these outfits or switching rules.** If you want to use the system, create your outfits and assign the conditions yourself in its MCM; otherwise, no setup is needed. Unlike the visual-only helmet behavior below, this system equips and unequips the outfit items.
+[Skyrim Outfit Equipment System NG](https://www.nexusmods.com/skyrimspecialedition/mods/147011) can change outfits automatically, for you or for NPCs you pick. You can set different clothing or armour for places such as cities, inns, and dungeons, and for conditions such as rain, snow, combat, swimming, and sleeping.
+
+**We do not set up any outfits or switching rules for you.** If you want to use it, make your outfits and assign them in its MCM, which is listed as **SkyOutfitEquipSystem**. If you do not, there is nothing to do. Unlike the helmet behaviour below, which only changes what you see, this system really equips and unequips the items.
 
 #### Helmet Toggle 2
 
-[Helmet Toggle 2](https://www.nexusmods.com/skyrimspecialedition/mods/100617) automatically changes how helmets and hoods appear on the player and NPCs. Authoria is set up to **hide headgear in safe places and during dialogue**, then show it again when adventuring. This is a visual change: you do not need to manage helmets manually for the effect to work. If you assign a hotkey in Helmet Toggle 2's MCM, you take manual control of the player's helmet and disable that automatic behavior **for your character**.
+[Helmet Toggle 2](https://www.nexusmods.com/skyrimspecialedition/mods/100617) hides and shows headgear on its own, for you and for NPCs. It covers helmets, hoods, masks, and hats. This is how we set it up:
+
+- **Hidden** indoors in safe places (inns, shops, homes, and buildings in cities and towns) and during dialogue.
+- **Shown** in combat, and in daylight if you are a vampire.
+
+It is a visual change, and you do not have to manage helmets yourself.
+
+Your headgear still counts while it is hidden. Its armor and enchantments keep working. Followers who are travelling with you keep their headgear showing, because the follower option is off by default. You can turn it on in the MCM under Helmet Toggle 2.
+
+There is also a hotkey mode, and it is **off by default**. In Helmet Toggle 2's MCM you can set **Hotkey type** to **Simple** or **Dynamic**. Simple puts your headgear on or takes it off with one key press, so you are in manual control of your own character. Dynamic cycles between automatic, always on, and always off. The key saved in our settings is **Y**.
 
 #### Nudity and OStim scenes
 
-**Authoria includes nudity and optional adult scenes.** They are integrated into particular relationships and dialogue choices rather than interrupting ordinary exploration or combat. Scenes can arise through romance with a small number of followers or through specific conversations, so a player can engage with that content when it fits their character. The intent is for intimacy to feel like part of those stories, not a recurring pop-up or a requirement for progression.
+**Authoria includes nudity and optional adult scenes.** Since 2.9.9 there is one profile, and this content is part of it. There is no safe-for-work version. [Post-installation & Official Options](PostInstallationGuide.md#choose-your-included-options) lists every option we support, and removing the adult content is not one of them. Read this section before you decide to install.
 
-Authoria uses [OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163) for these scenes. If your system struggles during one, open **Softbody's MCM** and disable its **special body** option to reduce the load.
+We kept it out of the way. Scenes come from particular relationships and dialogue choices. They do not interrupt exploration or combat, and no quest needs one to progress.
+
+##### What is in the list
+
+- **Nude bodies.** The body mods are nude under clothing: CBBE 3BA and Ultimate Body Enhancer for women, HIMBO and The New Gentleman for men. Any character with nothing equipped is fully nude.
+- **[OStim Standalone](https://www.nexusmods.com/skyrimspecialedition/mods/98163)** and its animation, sound, and effects add-ons. This is what plays the scenes. They are explicit.
+
+##### Where scenes come from
+
+- **Follower romance.** Kaidan, Auri, Ashe, Serana, and Val Serano can lead to a scene if you pursue a romance with them. You have to choose it in dialogue.
+- **A few quests and conversations.** *An Evening With Angi* starts when Angi invites you into her cabin for a meal. *Caught Red Handed* in Riften has an OStim patch. Ostim Resolutions adds some extra dialogue choices to existing quests. We blocked the ones that felt out of place. Tell us if you find one we missed.
+- **NPCs on their own.** OStim NPCs lets NPC couples have a scene without you. With our settings this only happens between 9 PM and 5 AM, only between NPCs who are already lovers, only in a bed, and only one scene at a time. It does not happen in the streets of towns or in guild halls. It can happen in inns. Bandits and similar enemies can have one too, at most once a night. They do not stop if you walk in. Your followers do not take part.
+- **The OStim start key.** OStim's own **Scene start** key is **Up Arrow**. Pressing it while you look at an NPC starts a scene with them. Holding it while you look at no one starts a solo scene.
+
+##### Turning things off
+
+- **Romance and quest scenes:** do not pick those dialogue options.
+- **NPC scenes:** open the **OStim NPCs** MCM and turn on **Disable automatic scene starts**.
+- **The start key:** rebind or unmap **Scene start** in OStim's MCM.
+
+##### Scene controls
+
+These are OStim's default keys. We did not change them. You can rebind all of them in OStim's MCM, which you will want to do on a keyboard without a number pad.
+
+| Action | Key |
+| --- | --- |
+| End the scene | **Numpad .** |
+| Move through the menu | **Numpad 8** (up), **Numpad 5** (down), **Numpad 4** (left), **Numpad 6** (right) |
+| Choose the selected option | **Numpad 7** |
+| Speed up / slow down | **Numpad +** / **Numpad -** |
+| Switch between manual and automatic control | **Numpad 0** |
+| Free camera | **Numpad /** |
+| Hide the scene UI | **Numpad \*** |
+
+##### Performance
+
+If your PC struggles during a scene, open the **GT Softbody** MCM. Under **Special Body During SexAnimation Settings**, turn off **Enable special body to Player (SexLab/OStim)** and **Enable special body to NPC (SexLab/OStim)**. We ship both turned on.
